@@ -1,0 +1,84 @@
+{
+    "services": [
+        {
+            "serviceId": "03470f99-9552-44c2-b50f-13b3713c4942",
+            "serviceName": "CreateMessage",
+            "serviceETag": "77f31359-777b-4c2a-a707-20032dd4695a",
+            "objects": [
+                {
+                    "objectId": "2370",
+                    "objectName": "secureMessage",
+                    "objectETag": "07b40c17-8d88-4779-b6d0-db859f6f7652"
+                }
+            ]
+        },
+        {
+            "serviceId": "913bec13-b266-47a3-bedc-4c2a0fce2437",
+            "serviceName": "CustomerDetailsObjService",
+            "serviceETag": "a6c2679e-94de-4682-993d-5b152911f6c5",
+            "objects": [
+                {
+                    "objectId": "1641",
+                    "objectName": "GetCustomerDetails",
+                    "objectETag": "7c5bb877-96ab-40bf-a10e-8fbbe503c76b"
+                },
+                {
+                    "objectId": "1784",
+                    "objectName": "UpdateCustomerDetails",
+                    "objectETag": "0c7c68c9-8bbe-4b26-9a4a-f546b5413cf4"
+                }
+            ]
+        },
+        {
+            "serviceId": "d83790a4-2b14-4f76-8811-72af41cd09dd",
+            "serviceName": "CustomerRoleServices",
+            "serviceETag": "6270f033-2853-438f-ba6f-53bc5ab900be",
+            "objects": [
+                {
+                    "objectId": "2432",
+                    "objectName": "CustomerRole",
+                    "objectETag": "4d280590-1b17-4c76-9b7e-2a2a0afab0c5"
+                }
+            ]
+        },
+        {
+            "serviceId": "f9c9d47a-e170-413a-b740-4154b2e3e7d1",
+            "serviceName": "EmailTemplateServices",
+            "serviceETag": "a4d1f3b2-ffe7-40c9-9c8c-50bdab8e1aad",
+            "objects": [
+                {
+                    "objectId": "8035",
+                    "objectName": "EmailTemplate",
+                    "objectETag": "1b557795-340f-4b68-b9a2-ab517f53924c"
+                }
+            ]
+        },
+        {
+            "serviceId": "28c85cdc-f789-4072-8def-020b64c62b7a",
+            "serviceName": "KeyCloakObjService",
+            "serviceETag": "eaf9404c-3a46-44ce-8440-c7f3c6792188",
+            "objects": [
+                {
+                    "objectId": "5871",
+                    "objectName": "KeycloakUsers",
+                    "objectETag": "1ab11621-89d4-417a-9b8a-855458f73ea1"
+                }
+            ]
+        },
+        {
+            "serviceId": "94bd8b7e-a8f3-4798-9763-f43bfa726d51",
+            "serviceName": "Messages",
+            "serviceETag": "fbfd4118-8044-4b23-aee8-c2bbf9541866",
+            "objects": [
+                {
+                    "objectId": "6237",
+                    "objectName": "MessageCategory",
+                    "objectETag": "412882a8-52bb-421d-ad2d-4c81059e9e1a"
+                }
+            ]
+        }
+    ],
+    "appInfo": {
+        "serviceDocEtag": "0000019CE0E46B40"
+    }
+}

@@ -1,0 +1,277 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizUserWidget",
+    "DNDConfig": null,
+    "_children_": [],
+    "_height_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 1,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_percent_": true,
+    "_skin_": "sc7198f91e354558ac64a69676ffc739",
+    "_top_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "android": {},
+    "androidwearos": {},
+    "areflexpropsreferenced": false,
+    "autogrowmode": 0,
+    "canUpdateUI": true,
+    "centerx": {
+        "type": "string",
+        "value": "50%"
+    },
+    "centery": {
+        "type": "string",
+        "value": "50%"
+    },
+    "clipbounds": false,
+    "containerweight": 0,
+    "dataDiffs": {
+        "btnCancel": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "afda651ce41f4ceb9c8656fc896961b5",
+                "srcKUID": "u33fb300dbe344e1b8319bdf92874297",
+                "wType": "Button"
+            }
+        },
+        "btnOK": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "b156ca65d6a345aeb46178e91d579695",
+                "srcKUID": "ud4289f5d4d842e08f9eb0512f729b3c",
+                "wType": "Button"
+            }
+        },
+        "btnYes": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "fdc264937cb643f8b98d3a5d1e862595",
+                "srcKUID": "ua20f4261d1b4497b4e57a27eaa928eb",
+                "wType": "Button"
+            }
+        },
+        "confirmationNewPopup": {
+            "__events__": {},
+            "__info__": {
+                "isRoot": true,
+                "kuid": "de2a27a2431a4dc3be0a546dd82c406c",
+                "srcKUID": "u0d2fd8ac8fc444692e895099f0f2d1d",
+                "wType": "FlexContainer"
+            },
+            "centerX": {
+                "Default": {
+                    "type": "string",
+                    "value": "50%"
+                }
+            },
+            "centerY": {
+                "Default": {
+                    "type": "string",
+                    "value": "50%"
+                }
+            },
+            "isVisible": true,
+            "responsiveData": {}
+        },
+        "flxButtons": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "e025216cb9ee449cb1af7e4fdee7f9cb",
+                "srcKUID": "u10fefb66561442e867b09958e5bf1e3",
+                "wType": "FlexContainer"
+            },
+            "autogrowMode": {
+                "Default": 0
+            },
+            "height": {
+                "Default": {
+                    "type": "string",
+                    "value": "45dp"
+                }
+            },
+            "responsiveData": {},
+            "top": {
+                "Default": {
+                    "type": "string",
+                    "value": "32dp"
+                }
+            }
+        },
+        "flxMainPopup": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "i207a696d8c44b5b9baa6d94bab0a2d5",
+                "srcKUID": "u911e15287ea4750a59f361aeec813ab",
+                "wType": "FlexContainer"
+            },
+            "responsiveData": {
+                "b1": {
+                    "width": {
+                        "type": "string",
+                        "value": "35%"
+                    }
+                },
+                "b2": {
+                    "width": {
+                        "type": "string",
+                        "value": "45%"
+                    }
+                },
+                "b3": {
+                    "width": {
+                        "type": "string",
+                        "value": "75%"
+                    }
+                }
+            },
+            "width": {
+                "Default": {
+                    "type": "string",
+                    "value": "456dp"
+                }
+            }
+        },
+        "flxOK": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "ia11140e8b024d99861e083cad816914",
+                "srcKUID": "ub25b39e39574acc9912da2df98999fd",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxTitle": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "b9ebfc853e5843fdb1c3a824cf6e239b",
+                "srcKUID": "ua8f39d048294a828bad0489d87f76c7",
+                "wType": "FlexContainer"
+            }
+        },
+        "imgClose": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "ac20b2942a994312970e2597f4190008",
+                "srcKUID": "u87d660c3a6a4399bd4956816f590c6d",
+                "wType": "Image"
+            },
+            "src": "closeicon.png"
+        },
+        "lblDescription": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "hc34d090fd08450a99a7bb6e44635bf3",
+                "srcKUID": "u9d5c136d7e94cf8bca79aadbbcab4be",
+                "wType": "Label"
+            }
+        },
+        "lblpopupTitle": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "ca8c4b5b32eb448eaaa53bce2e86dd29",
+                "srcKUID": "u21eca28213c49889fd138595ab42449",
+                "wType": "Label"
+            },
+            "isVisible": true,
+            "responsiveData": {
+                "b2": {},
+                "b3": {}
+            }
+        },
+        "rTxPopupDescription": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "c2d4eebcbd37453a9f41350c57b0db47",
+                "srcKUID": "u1aef554020d4e1fab6d0ff8cdf54bec",
+                "wType": "RichText"
+            },
+            "centerX": {
+                "Default": {
+                    "type": "string",
+                    "value": "50%"
+                }
+            },
+            "responsiveData": {
+                "b2": {
+                    "width": null
+                },
+                "b3": {
+                    "text": "<p style=\"font-size:14px; color:#292929;\">\nAre you sure you want to use this template? \nSaving this will override the existing template, as another template already exists for the same type.\n</p>",
+                    "width": null
+                }
+            },
+            "text": "<p style=\"font-size:16px; color:#292929;\">\nAre you sure you want to use this template? \nSaving this will override the existing template, as another template already exists for the same type.\n</p>",
+            "width": {
+                "Default": {
+                    "type": "string",
+                    "value": "90%"
+                }
+            }
+        }
+    },
+    "desktopweb": {},
+    "enablescrolling": true,
+    "id": "confirmationPopup",
+    "info": null,
+    "ipad": {},
+    "iphone": {},
+    "iscustomlayout": false,
+    "isdatareferenced": false,
+    "isvisible": true,
+    "kiosk": {},
+    "kuid": "de2a27a2431a4dc3be0a546dd82c406c",
+    "layouttype": 2,
+    "masterType": 0,
+    "name": "kony.ui.UserWidgetInstance",
+    "parent": "flxPopupContainer",
+    "pf": "frmCreateTemplate",
+    "responsiveData": {},
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "retainflowhorizontalalignment": false,
+    "snapgridsize": 10,
+    "snaptogrid": true,
+    "sourceUserWidget": "u0d2fd8ac8fc444692e895099f0f2d1d",
+    "spa": {},
+    "spaan": {},
+    "spaandroidtablet": {},
+    "spabb": {},
+    "spaip": {},
+    "spaipad": {},
+    "spamobile": {},
+    "spatablet": {},
+    "spawindowstablet": {},
+    "spawinphone8": {},
+    "tabrcandroid": {},
+    "vizProps": {
+        "hidewidgethierarchy": false
+    },
+    "wType": "UserWidgetInstance",
+    "windows10": {},
+    "windows8": {},
+    "winphone10": {},
+    "winphone8": {},
+    "zindex": 1
+}

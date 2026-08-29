@@ -1,0 +1,126 @@
+{
+    "classname": "dropDownComponent",
+    "definitions": {
+        "apis": {
+            "custom": [
+                {
+                    "group": "General",
+                    "kuid": "i8a4775d76444b9ea097c0fafe2f867e",
+                    "paramList": [],
+                    "propertyKey": "setDropdownData",
+                    "pw": {
+                        "displayName": "setDropdownData",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "u9cec70a741f42f290fdd77671ebd899",
+                    "type": "event"
+                }
+            ],
+            "passthrough": []
+        },
+        "events": {
+            "custom": [
+                {
+                    "group": "General",
+                    "kuid": "d88b16ef15d84caca4026f84ebbc6ae8",
+                    "paramList": [],
+                    "propertyIndex": 1,
+                    "propertyKey": "onSearch",
+                    "pw": {
+                        "displayName": "onSearch",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "u9cec70a741f42f290fdd77671ebd899",
+                    "type": "event"
+                }
+            ],
+            "passthrough": [
+                {
+                    "access": "Enable",
+                    "group": "General",
+                    "kuid": "af2b964c9b9048dc8f547b0bd32fad02",
+                    "originalPropertyKey": "onTouchStart",
+                    "propertyIndex": 2,
+                    "propertyKey": "onTouchStart1",
+                    "pw": {
+                        "access": "readwrite",
+                        "category": "action",
+                        "displayName": "onTouchStart1",
+                        "srcWidget": "imgDropDown",
+                        "type": "action",
+                        "uiRepresentation": "Label-Label-Button-Button",
+                        "wType": "Image"
+                    },
+                    "srcWgtKUID": "u383cc4116684f988cf9f3c52267dc24",
+                    "translateAtInstance": false
+                }
+            ]
+        },
+        "groups": {
+            "apis": [
+                "General"
+            ],
+            "events": [],
+            "properties": [],
+            "widgets": []
+        },
+        "properties": {
+            "custom": [],
+            "passthrough": [
+                {
+                    "access": "Enable",
+                    "group": "General",
+                    "kuid": "e36ad7bc39fd40f3b3df5504c5af141c",
+                    "originalPropertyKey": "text",
+                    "propertyIndex": 1,
+                    "propertyKey": "text",
+                    "pw": {
+                        "access": "readwrite",
+                        "category": "look",
+                        "dependencyConditions": {},
+                        "dependentKeysKUIDs": null,
+                        "displayName": "Text",
+                        "isHiddenInTool": false,
+                        "srcWidget": "lblDropDown",
+                        "type": "string",
+                        "uiRepresentation": "Label-Textbox",
+                        "wType": "Label"
+                    },
+                    "srcWgtKUID": "u7256e58cd524f5ea8489544a26cfda9"
+                },
+                {
+                    "access": "Enable",
+                    "group": "General",
+                    "kuid": "d40b9389f88e4c3cb9ca8d2626b3d5e8",
+                    "originalPropertyKey": "i18n_text",
+                    "propertyIndex": 3,
+                    "propertyKey": "i18ntext",
+                    "pw": {
+                        "access": "constructor",
+                        "category": "look",
+                        "dependencyConditions": {},
+                        "dependentKeys": [
+                            "text"
+                        ],
+                        "dependentKeysKUIDs": [
+                            "dbc601ebb61745b095559689a73f4896"
+                        ],
+                        "displayName": "Text i18n Key",
+                        "isHiddenInTool": false,
+                        "srcWidget": "lblDropDown",
+                        "type": "enum",
+                        "uiRepresentation": "Label-Combobox",
+                        "wType": "Label"
+                    },
+                    "srcWgtKUID": "u7256e58cd524f5ea8489544a26cfda9"
+                }
+            ]
+        },
+        "widgets": {
+            "expose": [],
+            "passthrough": []
+        }
+    },
+    "namespace": "com.BRIOlb.Resources",
+    "version": "1.0.0"
+}

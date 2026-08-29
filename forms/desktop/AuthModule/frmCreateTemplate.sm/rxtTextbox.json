@@ -1,0 +1,51 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizRichText",
+    "DNDConfig": null,
+    "_height_": {
+        "type": "ref",
+        "value": "preferred"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "0"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_skin_": "sa3221259929498abf90248b2e3ff5fc",
+    "_text_": "<div style=\\\"background-color:#ddeffc;padding:15%\\\"><div><div align=\\\"center\\\"><img style=\\\"text-align:right;width:200px;border:0\\\" src=\\\"https://bri.co.id/o/bri-corporate-theme/images/bri-logo.png\\\" alt=\\\"BRI_logo\\\" width=\\\"200\\\"></div><br></div><div style=\\\"background-color:#fff;padding:1% 6%;border-radius:12px\\\"><div style=\\\"width:95%;margin:0 0 50px 0\\\"><div style=\\\"display:inline-block;text-align:left\\\"><table style=\\\"width:50%\\\" width=\\\"50%\\\"><tbody><tr><td width=\\\"200\\\"></td></tr></tbody></table><br><strong style=\\\"font-size:32px;line-height:42px\\\">Account Information</strong><br><br><div style=\\\"font-size:16px;line-height:24px\\\">Dear valued customer,<br><br>Your digital banking application is approved. You can use our system by login with account details as follows :<br><br><div style=\\\"font-size:16px;color:#292929\\\">User ID &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; : %userName%<br>Temporary Password &nbsp;: %passWord%</div><br><span style=\\\"color:#292929;font-size:16px;font-family:Serif\\\">Please note that the password you are currently using is temporary. For security puposes, we will prompt you to change it upon your first login. Should you have any questions or concerns, please do not hesitate to reach our support team. We appreciate you use of our services.</span><br><br><br><div style=\\\"margin:0 auto;max-width:150px\\\"><a href=\\\"%loginLink%\\\" method=\\\"get\\\" target=\\\"_blank\\\"><button type=\\\"submit\\\" style=\\\"color:#fff;width:200px;height:48px;background:#3490ec;border-radius:10px;font-size:18px;font-weight:700;cursor:pointer;border:none;line-height:21.6px\\\">Login</button></a></div><br><br><div align=\\\"left\\\"><span style=\\\"color:#292929;line-height:24px\\\"><strong></strong>Best regards,<br>BRINYA team</span></div></div></div></div></div><br><div style=\\\"font-size:14px;color:#1078ca;line-height:42px\\\" align=\\\"center\\\">© 2024 PT.Bank Rakyat Indonesia (Persero) Tbk. | All Rights Reserved.</div></div>",
+    "_top_": {
+        "type": "string",
+        "value": "8dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "_wrapping_": 2,
+    "canUpdateUI": true,
+    "containerweight": 100,
+    "contentalignment": 4,
+    "id": "rxtTextbox",
+    "info": null,
+    "iscustomlayout": false,
+    "isvisible": false,
+    "kuid": "ie50d0c3d5e447068eedab2cd3733551",
+    "linkskin": "s3d710417b294a229552f811941635a4",
+    "name": "kony.ui.RichText",
+    "parent": "flxContent",
+    "pf": "frmCreateTemplate",
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "wType": "RichText",
+    "widgetalignment": 5
+}

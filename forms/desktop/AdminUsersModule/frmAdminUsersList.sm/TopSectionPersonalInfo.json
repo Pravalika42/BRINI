@@ -1,0 +1,176 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizUserWidget",
+    "DNDConfig": null,
+    "_children_": [],
+    "_height_": {
+        "type": "ref",
+        "value": "preferred"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 1,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_percent_": true,
+    "_skin_": "s89853aafd734b5ebabd17a7d5b2844c",
+    "_top_": {
+        "type": "string",
+        "value": "24dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "android": {},
+    "androidwearos": {},
+    "areflexpropsreferenced": false,
+    "autogrowmode": 1,
+    "canUpdateUI": true,
+    "clipbounds": false,
+    "containerweight": 0,
+    "dataDiffs": {
+        "flxLeftContainer": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "g790342adcb3466a883368fbc6c5d1f3",
+                "srcKUID": "f9d66d54d33e491f843877286735cbb3",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxLine": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "e07b5b6aed244f36b4b1b8d61ce11ad8",
+                "srcKUID": "b7103cddfa50465ea02a28855910cd68",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxSetRol": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "h099032b3ebc46d09d62e21b67fb7e3a",
+                "srcKUID": "f6cb7e4ee2774f2f8f1be7dfa8ef417b",
+                "wType": "FlexContainer"
+            },
+            "isVisible": false,
+            "responsiveData": {}
+        },
+        "flxTopContainer": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "e934ee7527714f9fb28626d1e7279b11",
+                "srcKUID": "i3662b52186944c2bc336d9231346e12",
+                "wType": "FlexContainer"
+            }
+        },
+        "headingtop": {
+            "__events__": {},
+            "__info__": {
+                "isRoot": true,
+                "kuid": "bbff76c5950e4a159870f0d21a9ad80d",
+                "srcKUID": "a6c63e1a9122416d92d2068b68c37bf5",
+                "wType": "FlexContainer"
+            },
+            "autogrowMode": {
+                "Default": 1
+            },
+            "height": {
+                "Default": {
+                    "type": "ref",
+                    "value": "preferred"
+                }
+            },
+            "responsiveData": {},
+            "top": {
+                "Default": {
+                    "type": "string",
+                    "value": "24dp"
+                }
+            }
+        },
+        "imgAdd": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "ea99c42506ca424a9080f44fb29c289a",
+                "srcKUID": "ee159e45930b4a55841de34b4dbf3621",
+                "wType": "Image"
+            }
+        },
+        "lblEdit": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "j4d06f6b765140cbb4714794157c6cb3",
+                "srcKUID": "e6f33f617638430199e164c9b56cc5b3",
+                "wType": "Label"
+            },
+            "isVisible": false,
+            "responsiveData": {}
+        },
+        "lblUsersList": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "c9eebcbb02c146d7bc82d4a218450fc8",
+                "srcKUID": "aad0e88e88cb4e5e8b4ddd149edb0f57",
+                "wType": "Label"
+            },
+            "i18n_text": "i18n.BRI.PersonalInfo",
+            "responsiveData": {},
+            "text": "Personal Info"
+        }
+    },
+    "desktopweb": {},
+    "enablescrolling": true,
+    "id": "TopSectionPersonalInfo",
+    "info": null,
+    "ipad": {},
+    "iphone": {},
+    "iscustomlayout": false,
+    "isdatareferenced": false,
+    "isvisible": true,
+    "kiosk": {},
+    "kuid": "bbff76c5950e4a159870f0d21a9ad80d",
+    "layouttype": 2,
+    "masterType": 0,
+    "name": "kony.ui.UserWidgetInstance",
+    "parent": "flxUsersDetailsSection",
+    "pf": "frmAdminUsersList",
+    "responsiveData": {},
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "retainflowhorizontalalignment": false,
+    "snapgridsize": 10,
+    "snaptogrid": true,
+    "sourceUserWidget": "a6c63e1a9122416d92d2068b68c37bf5",
+    "spa": {},
+    "spaan": {},
+    "spaandroidtablet": {},
+    "spabb": {},
+    "spaip": {},
+    "spaipad": {},
+    "spamobile": {},
+    "spatablet": {},
+    "spawindowstablet": {},
+    "spawinphone8": {},
+    "tabrcandroid": {},
+    "vizProps": {
+        "hidewidgethierarchy": false
+    },
+    "wType": "UserWidgetInstance",
+    "windows10": {},
+    "windows8": {},
+    "winphone10": {},
+    "winphone8": {},
+    "zindex": 1
+}

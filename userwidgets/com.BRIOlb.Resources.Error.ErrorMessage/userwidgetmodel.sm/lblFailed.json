@@ -1,0 +1,83 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizLabel",
+    "DNDConfig": null,
+    "_height_": {
+        "type": "string",
+        "value": "35dp"
+    },
+    "_left_": {
+        "type": "string",
+        "value": ""
+    },
+    "_margin_": [
+        1,
+        1,
+        1,
+        1
+    ],
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_skin_": "sd956c334e904e76948ac61fdbe51f8d",
+    "_text_": "",
+    "_top_": {
+        "type": "string",
+        "value": "24dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "90%"
+    },
+    "_wrapping_": 2,
+    "android": {
+        "textStyle": {
+            "letterSpacing": 0,
+            "strikeThrough": false
+        }
+    },
+    "canUpdateUI": true,
+    "centerx": {
+        "type": "string",
+        "value": "50%"
+    },
+    "containerweight": 100,
+    "contentalignment": 4,
+    "id": "lblFailed",
+    "info": null,
+    "ipad": {
+        "psp": {
+            "wrapping": 2
+        }
+    },
+    "iphone": {
+        "psp": {
+            "wrapping": 2
+        }
+    },
+    "iscustomlayout": false,
+    "isvisible": true,
+    "kuid": "u074cfe389af4e8790aa8a97835598d4",
+    "name": "kony.ui.Label",
+    "parent": "flxErrorContent",
+    "pf": "userwidgetmodel",
+    "responsiveData": {
+        "b1": {
+            "contentAlignment": 5
+        },
+        "b2": {
+            "contentAlignment": 5
+        },
+        "b3": {
+            "contentAlignment": 5,
+            "skin": "s5ab7492ba0b49f1b5e2b5e0e86b5ffc"
+        }
+    },
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "texti18n": "i18n.BRI.Failed",
+    "tooltip": "",
+    "wType": "Label"
+}

@@ -1,0 +1,67 @@
+{
+    "DNDConfig": null,
+    "_height_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 6,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_percent_": true,
+    "_skin_": "s4f7bd6991744cea87cfa11deb268f01",
+    "_top_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "allboxes": [],
+    "canUpdateUI": true,
+    "children": [
+        "flxLeft",
+        "flxBodyContainer"
+    ],
+    "clipbounds": false,
+    "containerweight": 100,
+    "enablescrolling": true,
+    "id": "flxContentGrp",
+    "info": null,
+    "iscustomlayout": false,
+    "isvisible": true,
+    "kuid": "b841fbfb1ce4486ab75aa1d205c07b94",
+    "layouttype": 3,
+    "name": "kony.ui.FlexContainer",
+    "parent": "flxContents",
+    "pf": "frmEmailTemplate",
+    "responsiveData": {
+        "b2": {
+            "layoutType": 2
+        },
+        "b3": {
+            "layoutType": 2
+        }
+    },
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "retainflowhorizontalalignment": false,
+    "snapgridsize": 10,
+    "snaptogrid": true,
+    "wType": "FlexContainer",
+    "widgetalignment": 1
+}

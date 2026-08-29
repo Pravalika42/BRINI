@@ -1,0 +1,74 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizTextBox2",
+    "DNDConfig": null,
+    "_bottom_": {
+        "type": "string",
+        "value": "0"
+    },
+    "_height_": {
+        "type": "string",
+        "value": "40dp"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "0"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_padding_": [
+        2,
+        0,
+        2,
+        0
+    ],
+    "_placeholder_": "Enter Subject",
+    "_skin_": "s381f1dc0e8b4881a7689de9791d1254",
+    "_text_": "",
+    "_width_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "autocapitalize": "none",
+    "autocomplete": false,
+    "autocorrect": false,
+    "autofilter": false,
+    "canUpdateUI": true,
+    "containerheight": "",
+    "containerheightmode": 1,
+    "containerweight": 100,
+    "contentalignment": 4,
+    "desktopweb": {
+        "placeholderSkin": "s840b1c6726e466b9181a45dcca5bca4",
+        "psp": {
+            "hoverSkin": "s381f1dc0e8b4881a7689de9791d1254"
+        }
+    },
+    "disabledSkins": {},
+    "focusskin": "s381f1dc0e8b4881a7689de9791d1254",
+    "id": "txtTransfer",
+    "info": null,
+    "iscustomlayout": false,
+    "isvisible": true,
+    "keyboardtype": "A",
+    "kuid": "u23d1971ae924cd7a3cff72ac62538a3",
+    "maxtextlength": 40,
+    "mode": "A",
+    "name": "kony.ui.TextBox2",
+    "parent": "flxSubjectBox",
+    "pf": "userwidgetmodel",
+    "placeholderskin": "s840b1c6726e466b9181a45dcca5bca4",
+    "responsiveData": {
+        "b3": {}
+    },
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "securetextentry": false,
+    "textinputmode": "A",
+    "tooltip": "",
+    "viewtype": "default",
+    "wType": "TextField"
+}

@@ -1,0 +1,201 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizUserWidget",
+    "DNDConfig": null,
+    "_children_": [],
+    "_height_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 1,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_percent_": true,
+    "_skin_": "sc7198f91e354558ac64a69676ffc739",
+    "_top_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "android": {},
+    "androidwearos": {},
+    "areflexpropsreferenced": false,
+    "autogrowmode": 0,
+    "canUpdateUI": true,
+    "clipbounds": false,
+    "containerweight": 0,
+    "dataDiffs": {
+        "SuccessFailurePopup": {
+            "__events__": {},
+            "__info__": {
+                "isRoot": true,
+                "kuid": "b6a8db6c66234c30a550387cd5a362e9",
+                "srcKUID": "e625f8df6ad74a0183364b86f01ab476",
+                "wType": "FlexContainer"
+            }
+        },
+        "btnResendLink": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "fe934bec18b04744bab45c096244eb60",
+                "srcKUID": "g9871a76925d44a08d9893dfb29c6f98",
+                "wType": "Button"
+            }
+        },
+        "flxMainPopup": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "dcbfd1f0cd4144e69ab18a622ac24507",
+                "srcKUID": "id6f60a2b1a14b8fb81de00114e7a4f3",
+                "wType": "FlexContainer"
+            },
+            "responsiveData": {
+                "b2": {
+                    "width": {
+                        "type": "string",
+                        "value": "55%"
+                    }
+                },
+                "b3": {
+                    "width": {
+                        "type": "string",
+                        "value": "85%"
+                    }
+                }
+            },
+            "width": {
+                "Default": {
+                    "type": "string",
+                    "value": "456dp"
+                }
+            }
+        },
+        "flxResendButton": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "ff6903896b3f435193b7c8d612a3a67f",
+                "srcKUID": "c33927dd3a84477fa6d7439f49170858",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxTitle": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "h29d0686284e4b51a5de5845f08189c3",
+                "srcKUID": "hb1cf15c38224e3086f4c980b2e54ff1",
+                "wType": "FlexContainer"
+            }
+        },
+        "imgVerificationSuccess": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "i78299633d9a401cadad0a78d74cd16c",
+                "srcKUID": "cba928dc2ce04899a883c0882d158a99",
+                "wType": "Image"
+            },
+            "centerY": {
+                "Default": {
+                    "type": "string",
+                    "value": ""
+                }
+            },
+            "responsiveData": {
+                "b2": {},
+                "b3": {}
+            },
+            "src": "failureicon.png",
+            "top": {
+                "Default": {
+                    "type": "string",
+                    "value": "24dp"
+                }
+            }
+        },
+        "lblVerifySuccessDescription": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "cf4ce36d7ea64e85aa04a9706a2985ae",
+                "srcKUID": "d65a1e458dbb43b591cae13efdb08f6b",
+                "wType": "Label"
+            },
+            "i18n_text": "i18n.BRI.serverFailureMessage",
+            "responsiveData": {
+                "b2": {},
+                "b3": {}
+            },
+            "text": "We are facing some technical issue. Please try again later."
+        },
+        "lblpopupTitle": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "j5302731ca06457b8d53d90c00ad2f01",
+                "srcKUID": "a85b31bd35944caa92a63546ed172c2a",
+                "wType": "Label"
+            },
+            "i18n_text": "i18n.BRI.failure",
+            "responsiveData": {
+                "b2": {},
+                "b3": {}
+            },
+            "text": "Failure"
+        }
+    },
+    "desktopweb": {},
+    "enablescrolling": true,
+    "id": "FailurePopup",
+    "info": null,
+    "ipad": {},
+    "iphone": {},
+    "iscustomlayout": false,
+    "isdatareferenced": false,
+    "isvisible": true,
+    "kiosk": {},
+    "kuid": "b6a8db6c66234c30a550387cd5a362e9",
+    "layouttype": 2,
+    "masterType": 0,
+    "name": "kony.ui.UserWidgetInstance",
+    "parent": "flxFailurePopup",
+    "pf": "frmLogin",
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "retainflowhorizontalalignment": false,
+    "snapgridsize": 10,
+    "snaptogrid": true,
+    "sourceUserWidget": "e625f8df6ad74a0183364b86f01ab476",
+    "spa": {},
+    "spaan": {},
+    "spaandroidtablet": {},
+    "spabb": {},
+    "spaip": {},
+    "spaipad": {},
+    "spamobile": {},
+    "spatablet": {},
+    "spawindowstablet": {},
+    "spawinphone8": {},
+    "tabrcandroid": {},
+    "vizProps": {
+        "hidewidgethierarchy": false
+    },
+    "wType": "UserWidgetInstance",
+    "windows10": {},
+    "windows8": {},
+    "winphone10": {},
+    "winphone8": {},
+    "zindex": 1
+}

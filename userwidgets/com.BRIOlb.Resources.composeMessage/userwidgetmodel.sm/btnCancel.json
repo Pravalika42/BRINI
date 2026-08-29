@@ -1,0 +1,87 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizButton",
+    "DNDConfig": null,
+    "_height_": {
+        "type": "string",
+        "value": "48dp"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_margin_": [
+        6,
+        6,
+        6,
+        6
+    ],
+    "_padding_": [
+        8,
+        0,
+        8,
+        0
+    ],
+    "_right_": {
+        "type": "string",
+        "value": "24dp"
+    },
+    "_skin_": "sa6bab0bad5443d88a57ab08b4166120",
+    "_text_": "Cancel",
+    "_top_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_width_": {
+        "type": "ref",
+        "value": "preferred"
+    },
+    "canUpdateUI": true,
+    "centerx": {
+        "type": "number",
+        "value": ""
+    },
+    "centery": {
+        "type": "number",
+        "value": ""
+    },
+    "containerweight": 100,
+    "contentalignment": 5,
+    "displaytext": true,
+    "focusskin": "sd6701e2182743e19f161d5d2f926d2a",
+    "id": "btnCancel",
+    "info": null,
+    "iscustomlayout": false,
+    "isvisible": true,
+    "kuid": "udc57dca09e14484857627e1ff878ba0",
+    "name": "kony.ui.Button",
+    "parent": "flxRightContainer",
+    "pf": "userwidgetmodel",
+    "responsiveData": {
+        "b2": {},
+        "b3": {
+            "centerX": {
+                "type": "string",
+                "value": "50%"
+            },
+            "centerY": {
+                "type": "string",
+                "value": ""
+            },
+            "right": {
+                "type": "string",
+                "value": "16dp"
+            },
+            "top": {
+                "type": "string",
+                "value": "12dp"
+            },
+            "width": {
+                "type": "string",
+                "value": "92%"
+            }
+        }
+    },
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "wType": "Button"
+}

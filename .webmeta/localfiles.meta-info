@@ -1,0 +1,26 @@
+{
+    "HEAD": "w36efec0196c4120ba53119abc3a9f55",
+    "w0c665898e744b9b83010c581de78cbf": {
+        "extension": "html",
+        "kuid": "w0c665898e744b9b83010c581de78cbf",
+        "name": "richtext.html",
+        "parent": "w36efec0196c4120ba53119abc3a9f55",
+        "type": "F"
+    },
+    "w36efec0196c4120ba53119abc3a9f55": {
+        "children": [
+            "wec862d2f68541428edb772506d29c56",
+            "w0c665898e744b9b83010c581de78cbf"
+        ],
+        "kuid": "w36efec0196c4120ba53119abc3a9f55",
+        "name": "localfiles",
+        "type": "L"
+    },
+    "wec862d2f68541428edb772506d29c56": {
+        "extension": "html",
+        "kuid": "wec862d2f68541428edb772506d29c56",
+        "name": "createtext.html",
+        "parent": "w36efec0196c4120ba53119abc3a9f55",
+        "type": "F"
+    }
+}

@@ -1,0 +1,73 @@
+{
+    "DNDConfig": null,
+    "_height_": {
+        "type": "ref",
+        "value": "preferred"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 6,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_percent_": true,
+    "_right_": {
+        "type": "string",
+        "value": "220dp"
+    },
+    "_skin_": "s1fbe1b86eb9419a9cdd3dbc8234f8e9",
+    "_top_": {
+        "type": "string",
+        "value": "8dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "384dp"
+    },
+    "allboxes": [],
+    "autogrowmode": 1,
+    "canUpdateUI": true,
+    "centerx": {
+        "type": "string",
+        "value": "50%"
+    },
+    "children": [
+        "flxTabSections",
+        "flxBodyContainer",
+        "flxNotificationFooter"
+    ],
+    "clipbounds": false,
+    "containerweight": 100,
+    "enablescrolling": true,
+    "id": "flxNotificationHistory",
+    "info": null,
+    "iscustomlayout": false,
+    "isvisible": true,
+    "kuid": "b23d8d564e1d425fb00e378075fe6b02",
+    "layouttype": 4,
+    "name": "kony.ui.FlexContainer",
+    "parent": "flxNotificationPopup",
+    "pf": "userwidgetmodel",
+    "responsiveData": {
+        "b3": {
+            "width": {
+                "type": "string",
+                "value": "92%"
+            }
+        }
+    },
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "retainflowhorizontalalignment": false,
+    "snapgridsize": 10,
+    "snaptogrid": true,
+    "wType": "FlexContainer",
+    "widgetalignment": 1
+}

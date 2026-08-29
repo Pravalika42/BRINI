@@ -1,0 +1,90 @@
+{
+    "DNDConfig": null,
+    "_height_": {
+        "type": "string",
+        "value": "639dp"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "3.33%"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 6,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_percent_": true,
+    "_skin_": "s89853aafd734b5ebabd17a7d5b2844c",
+    "_top_": {
+        "type": "string",
+        "value": "32dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "18.68%"
+    },
+    "allboxes": [],
+    "autogrowmode": 0,
+    "canUpdateUI": true,
+    "centerx": {
+        "type": "number",
+        "value": ""
+    },
+    "children": [
+        "hamburger"
+    ],
+    "clipbounds": false,
+    "containerweight": 100,
+    "enablescrolling": true,
+    "id": "flxLeft",
+    "info": null,
+    "iscustomlayout": false,
+    "isvisible": true,
+    "kuid": "ba45b0827e9b46a8bab13ca794cb4366",
+    "layouttype": 2,
+    "name": "kony.ui.FlexContainer",
+    "parent": "flxContentGroup",
+    "pf": "frmCustomerMaintanence",
+    "responsiveData": {
+        "b2": {
+            "centerX": {
+                "type": "string",
+                "value": ""
+            },
+            "isVisible": false,
+            "left": {
+                "type": "string",
+                "value": "3.75%"
+            },
+            "width": {
+                "type": "string",
+                "value": "35%"
+            },
+            "zIndex": 99
+        },
+        "b3": {
+            "isVisible": false,
+            "width": {
+                "type": "string",
+                "value": "75%"
+            },
+            "zIndex": 99
+        }
+    },
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "retainflowhorizontalalignment": false,
+    "snapgridsize": 10,
+    "snaptogrid": true,
+    "wType": "FlexContainer",
+    "widgetalignment": 1,
+    "zindex": 1
+}

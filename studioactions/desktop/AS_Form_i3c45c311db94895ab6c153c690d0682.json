@@ -1,0 +1,28 @@
+{
+    "AS_Form_i3c45c311db94895ab6c153c690d0682": {
+        "id": "AS_Form_i3c45c311db94895ab6c153c690d0682",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "frmOutboxMessage",
+            "type": "forms",
+            "platform": "",
+            "KUID": "bfc6446d6e8741d089ebd609061e5a6d"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__a4d31768b3b94c188692cbfb14356304",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "preShow",
+            "display": "preShow",
+            "inputparams": [],
+            "parentId": null,
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

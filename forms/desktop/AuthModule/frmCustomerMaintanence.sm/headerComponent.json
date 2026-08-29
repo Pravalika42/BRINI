@@ -1,0 +1,323 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizUserWidget",
+    "DNDConfig": null,
+    "_children_": [],
+    "_height_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 1,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_percent_": true,
+    "_skin_": "s89853aafd734b5ebabd17a7d5b2844c",
+    "_top_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "areflexpropsreferenced": false,
+    "autogrowmode": 0,
+    "canUpdateUI": true,
+    "clipbounds": false,
+    "containerweight": 0,
+    "dataDiffs": {
+        "bnNew": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "jdebf84e531b405b89eae0c95600aa1e",
+                "srcKUID": "ja1ae13e5ab047ecb7343f063df008c5",
+                "wType": "Button"
+            }
+        },
+        "btnPrevious": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "hcb4591c9d8f4919a015b4ae92c6f725",
+                "srcKUID": "f823a1a94fdd4d0ca1385cc7f92b8de9",
+                "wType": "Button"
+            }
+        },
+        "flxBodyContainer": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "h79766acd2a04f07b1149d3861c98d33",
+                "srcKUID": "e10540856b58463296ebbbcfd637fd25",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxBodyContainerInner": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "fa3accfbd5cb41909f3175544f7a6beb",
+                "srcKUID": "i40326383f344533aec587668d0711ac",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxDownPopup": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "db5065d2e416451780d66364b923eab3",
+                "srcKUID": "c97a9d5dcb1c40b9ba841adf3e2e456a",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxLeft": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "b4ed40f4a9004981aabb965894d171a3",
+                "srcKUID": "d69d97b529624b1184bbc752eb17ca61",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxMainHeader": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "f669d0c48ae14739b6cf8092b471dc81",
+                "srcKUID": "eb3b37987d454e6499060cf25e44bc1b",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxNew": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "ca8b7e58d5604fe9956b4852b4adbc81",
+                "srcKUID": "h9b6bc8ca5d64014b0e8e1832a5b62e3",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxNotifactionsIcon": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "cc481a3b43b244b6bc9bd70c733edecf",
+                "srcKUID": "f147e3896029440aad09f950100cb330",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxNotificationFooter": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "bcb3ca8dbeaf448fa76205bf8cc0b783",
+                "srcKUID": "je981718964c4bb99fec26b6f0515839",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxNotificationHistory": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "bf4e6412a81c4a0cbc97d1d17af82b3f",
+                "srcKUID": "b23d8d564e1d425fb00e378075fe6b02",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxNotificationPopup": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "dc3aa71cf9124840937af538d93bab9f",
+                "srcKUID": "a9b14e3fb7374a5384b0f495ea7a5eb5",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxPrevious": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "f8f888d8c4c94ac88f02c42c982a8bdd",
+                "srcKUID": "g00225160ebf46cd9d324ffcf962a6c4",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxProfile": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "c652b960d0da42fcb2bb37591209c625",
+                "srcKUID": "bc845bec2a4049069f1c60501091bece",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxRight": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "b52f88ce042241f28c84a8b3478563f7",
+                "srcKUID": "a7d70945b8f644a3a77e432bb9a02b5a",
+                "wType": "FlexContainer"
+            },
+            "isVisible": true,
+            "responsiveData": {}
+        },
+        "flxTabSections": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "a6928d05ffcb4dc68a932aaeee25561b",
+                "srcKUID": "f425669aa18e437dbf967a90fbb49eb3",
+                "wType": "FlexContainer"
+            }
+        },
+        "headerComponent": {
+            "__events__": {},
+            "__info__": {
+                "isRoot": true,
+                "kuid": "cad459137bf04bbc9327d9ecc61c4c57",
+                "srcKUID": "e74e1867926c4d8ab4f71ffd917ad56e",
+                "wType": "FlexContainer"
+            }
+        },
+        "imgBankLogo": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "de5a2cbe800546f5a629c2f72144c0c4",
+                "srcKUID": "df9995d5403741749af5471c1bcc6e0f",
+                "wType": "Image"
+            },
+            "src": "brinyalogo.png"
+        },
+        "imgHamburgerIcon": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "ea46eedfe3d94d60acab9fe11da3162c",
+                "srcKUID": "h3c7929290084346bdcc953b9a0f2ee3",
+                "wType": "Image"
+            },
+            "isVisible": false,
+            "responsiveData": {
+                "b2": {
+                    "isVisible": true
+                },
+                "b3": {
+                    "isVisible": true
+                }
+            },
+            "src": "hamburgericonblue1.png"
+        },
+        "imgLogOut": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "f3d20a1996a448858493b029f4dd853f",
+                "srcKUID": "eaa22f1c5c0647d0a049c8856fda38e7",
+                "wType": "Image"
+            }
+        },
+        "imgProfileIcon": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "h1cc6c8615f54e37bdfb76353c800066",
+                "srcKUID": "hff05fce8be14b719f503d4ebdb04c11",
+                "wType": "Image"
+            }
+        },
+        "imgProfilePic": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "iba5833c7f2c4a0abff6e7851c867bf3",
+                "srcKUID": "dd8c78e910474080893be6067e97fab6",
+                "wType": "Image"
+            },
+            "responsiveData": {},
+            "src": "downbriicon.png"
+        },
+        "imgTopArrow": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "a3280ef147b048e98595ba96dab8841c",
+                "srcKUID": "ab8526a5cbc24858870d761543b8ebc9",
+                "wType": "Image"
+            }
+        },
+        "lblLogout": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "efaa43ebed3247b9a7c66ed9ebc17dc3",
+                "srcKUID": "f8165588131f4412b2cea0ca0fdff1bd",
+                "wType": "Label"
+            }
+        },
+        "lblNotificationHistory": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "g2106cb6112c47b9ad6f245af58550f1",
+                "srcKUID": "e672bf0087ff45339f853d0a05b7b1a4",
+                "wType": "Label"
+            }
+        },
+        "lblNumbers": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "b3b7ed2c173942298f1f378a009a1f4c",
+                "srcKUID": "c917aa0e872d42d388f7ed54efaf9529",
+                "wType": "Label"
+            }
+        },
+        "lblOne": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "aecda5da833049e7ae5a72f34a328634",
+                "srcKUID": "gaa72550d7494ec7a9556c9be44f635e",
+                "wType": "Label"
+            }
+        },
+        "lblProfileName": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "bf7b3e530e2f485bbda0f604d7ddeced",
+                "srcKUID": "a358a656a3c543ae814291b2e98d62d2",
+                "wType": "Label"
+            },
+            "responsiveData": {
+                "b3": {}
+            },
+            "text": ""
+        },
+        "lblTwo": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "gc4d38281ec14c0aa99bf0dd3f44c71b",
+                "srcKUID": "je3399ece45148ac8c884eff6c04560c",
+                "wType": "Label"
+            }
+        },
+        "segNotifications": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "jd59dbc7af9d451aa485b24aca618c6a",
+                "srcKUID": "h0e5940225df4589804e5f93e52c4cb2",
+                "wType": "Segment"
+            }
+        }
+    },
+    "enablescrolling": true,
+    "id": "headerComponent",
+    "info": null,
+    "iscustomlayout": false,
+    "isdatareferenced": false,
+    "isvisible": true,
+    "kuid": "cad459137bf04bbc9327d9ecc61c4c57",
+    "layouttype": 2,
+    "masterType": 0,
+    "name": "kony.ui.UserWidgetInstance",
+    "parent": "flxHeader",
+    "pf": "frmCustomerMaintanence",
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "retainflowhorizontalalignment": false,
+    "snapgridsize": 10,
+    "snaptogrid": true,
+    "sourceUserWidget": "e74e1867926c4d8ab4f71ffd917ad56e",
+    "wType": "UserWidgetInstance",
+    "zindex": 1
+}

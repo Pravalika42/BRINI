@@ -1,0 +1,53 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizButton",
+    "DNDConfig": null,
+    "_height_": {
+        "type": "string",
+        "value": "40dp"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "0"
+    },
+    "_margin_": [
+        6,
+        6,
+        6,
+        6
+    ],
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_skin_": "s0d28a896edb43e2a2c2502a82d18adb",
+    "_text_": "      Reply",
+    "_top_": {
+        "type": "string",
+        "value": "0"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "123dp"
+    },
+    "canUpdateUI": true,
+    "containerId": true,
+    "containerweight": 100,
+    "contentalignment": 5,
+    "disabledSkins": {
+        "focusSkin": "s0ebdf3eec5d47cfae0ae5008e5edc7f"
+    },
+    "displaytext": true,
+    "id": "btnReply",
+    "info": null,
+    "iscustomlayout": false,
+    "isvisible": true,
+    "kuid": "acfa8fe3d0a641c5931bc0235b6f54dd",
+    "name": "kony.ui.Button",
+    "parent": "flxBtnReply",
+    "pf": "segReplyMessageRowTemplate",
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "wType": "Button"
+}

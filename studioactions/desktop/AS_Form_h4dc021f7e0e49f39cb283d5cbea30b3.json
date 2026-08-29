@@ -1,0 +1,27 @@
+{
+    "AS_Form_h4dc021f7e0e49f39cb283d5cbea30b3": {
+        "id": "AS_Form_h4dc021f7e0e49f39cb283d5cbea30b3",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "frmCustomerMaintanence",
+            "type": "forms",
+            "platform": null,
+            "KUID": "e9f7745e6a224cfba6891e14be8b16da"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__ide_preShow_d2e9ae5a1afb4c1aaa0edf93552afb42",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "formPreShow",
+            "display": "formPreShow",
+            "inputparams": [],
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

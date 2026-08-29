@@ -1,0 +1,58 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizButton",
+    "DNDConfig": null,
+    "_height_": {
+        "type": "string",
+        "value": "34dp"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_margin_": [
+        6,
+        6,
+        6,
+        6
+    ],
+    "_padding_": [
+        12,
+        8,
+        12,
+        8
+    ],
+    "_skin_": "sd05ad726d104d7285226c8f817ef9b3",
+    "_text_": "Transfer",
+    "_top_": {
+        "type": "string",
+        "value": "0"
+    },
+    "_width_": {
+        "type": "ref",
+        "value": "preferred"
+    },
+    "canUpdateUI": true,
+    "centery": {
+        "type": "string",
+        "value": "50%"
+    },
+    "containerId": true,
+    "containerweight": 100,
+    "contentalignment": 5,
+    "disabledSkins": {
+        "focusSkin": "s0ebdf3eec5d47cfae0ae5008e5edc7f"
+    },
+    "displaytext": true,
+    "id": "btnTransfer",
+    "info": null,
+    "iscustomlayout": false,
+    "isvisible": true,
+    "kuid": "h7a015112b0f47fd94103426e3095ccd",
+    "name": "kony.ui.Button",
+    "paddinginpixel": true,
+    "parent": "flxTransferLeft",
+    "pf": "segDraftMessageRowTemplate",
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "wType": "Button"
+}

@@ -1,0 +1,90 @@
+{
+    "DNDConfig": null,
+    "_height_": {
+        "type": "ref",
+        "value": "preferred"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 6,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_percent_": true,
+    "_skin_": "s87a06ebd09b4bbdac8fe9e8a9c9d3d2",
+    "_top_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "allboxes": [],
+    "autogrowmode": 1,
+    "canUpdateUI": true,
+    "children": [
+        "flxInnerNew"
+    ],
+    "clipbounds": false,
+    "containerweight": 100,
+    "enablescrolling": true,
+    "id": "flxSummarySectionNew",
+    "info": null,
+    "iscustomlayout": false,
+    "isvisible": true,
+    "kuid": "fea61c9192d448cb8248ec605260575b",
+    "layouttype": 2,
+    "maxheight": {
+        "type": "number",
+        "value": ""
+    },
+    "minheight": {
+        "type": "number",
+        "value": ""
+    },
+    "name": "kony.ui.FlexContainer",
+    "parent": "flxTopSectionPersonalInfo",
+    "pf": "frmAdminUsersList",
+    "responsiveData": {
+        "b1": {
+            "width": {
+                "type": "string",
+                "value": "62%"
+            }
+        },
+        "b3": {
+            "height": {
+                "type": "ref",
+                "value": "preferred"
+            },
+            "layoutType": 4,
+            "maxHeight": {
+                "type": "string",
+                "value": "750dp"
+            },
+            "minHeight": {
+                "type": "string",
+                "value": "490dp"
+            }
+        }
+    },
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "retainflowhorizontalalignment": false,
+    "snapgridsize": 10,
+    "snaptogrid": true,
+    "wType": "FlexContainer",
+    "widgetalignment": 1
+}

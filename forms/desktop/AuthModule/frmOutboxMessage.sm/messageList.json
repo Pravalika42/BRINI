@@ -1,0 +1,634 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizUserWidget",
+    "DNDConfig": null,
+    "_children_": [],
+    "_height_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 1,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_percent_": true,
+    "_skin_": "s89853aafd734b5ebabd17a7d5b2844c",
+    "_top_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "android": {},
+    "androidwearos": {},
+    "areflexpropsreferenced": false,
+    "canUpdateUI": true,
+    "clipbounds": false,
+    "containerweight": 0,
+    "dataDiffs": {
+        "NumSecand": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "bb5c1dd74eec46669d6f9b79aad4f52b",
+                "srcKUID": "u6671cb98f00414a8c8806c5df0f1d83",
+                "wType": "Label"
+            }
+        },
+        "flxDelete": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "b996e5ffb1db438f83bdb61c93606da5",
+                "srcKUID": "u39c76008bac462e99ae301026d47ece",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxDetails": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "jf906b6c89d6478993c5a73e79eb7dfd",
+                "srcKUID": "uf847cc502d549e3b065f0e70e738d15",
+                "wType": "FlexContainer"
+            },
+            "autogrowMode": {
+                "Default": 0
+            },
+            "centerX": {
+                "Default": {
+                    "type": "number",
+                    "value": ""
+                }
+            },
+            "centerY": {
+                "Default": {
+                    "type": "number",
+                    "value": ""
+                }
+            },
+            "height": {
+                "Default": {
+                    "type": "ref",
+                    "value": "preferred"
+                }
+            },
+            "left": {
+                "Default": {
+                    "type": "string",
+                    "value": "0dp"
+                }
+            },
+            "maxHeight": {
+                "Default": {
+                    "type": "number",
+                    "value": ""
+                }
+            },
+            "responsiveData": {
+                "b3": {
+                    "centerX": {
+                        "type": "string",
+                        "value": ""
+                    },
+                    "centerY": {
+                        "type": "string",
+                        "value": ""
+                    },
+                    "height": {
+                        "type": "string",
+                        "value": "96dp"
+                    },
+                    "left": {
+                        "type": "string",
+                        "value": ""
+                    },
+                    "maxHeight": {
+                        "type": "string",
+                        "value": "96dp"
+                    },
+                    "right": {
+                        "type": "string",
+                        "value": "0dp"
+                    },
+                    "top": {
+                        "type": "string",
+                        "value": "0dp"
+                    }
+                }
+            },
+            "right": {
+                "Default": {
+                    "type": "number",
+                    "value": ""
+                }
+            },
+            "top": {
+                "Default": {
+                    "type": "string",
+                    "value": "0dp"
+                }
+            }
+        },
+        "flxDropDown": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "e5c3b2a485c644679a8d4884d913c154",
+                "srcKUID": "ue12cfec82dc4019a9b9d9a6336a9744",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxEmptyTrash": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "fb1e051bd05b42ecaca273b85d81d9a5",
+                "srcKUID": "u5084fe5fb944504b33a8099b6f99ece",
+                "wType": "FlexContainer"
+            },
+            "isVisible": false,
+            "responsiveData": {}
+        },
+        "flxLeftContainer": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "j76c6e4c53764f548a5a74e45e4446f9",
+                "srcKUID": "u11f0eef913944069afe9024f6b90e80",
+                "wType": "FlexContainer"
+            },
+            "left": {
+                "Default": {
+                    "type": "string",
+                    "value": "24dp"
+                }
+            },
+            "responsiveData": {
+                "b3": {
+                    "left": {
+                        "type": "string",
+                        "value": "8dp"
+                    }
+                }
+            }
+        },
+        "flxLine": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "g2a2bba2810f4f80b6c5bb8a6f6d747e",
+                "srcKUID": "ufe0e0cb225b4290861d0fea76876ff7",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxMessage": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "ddb715090fb24e378cc721e12a9f5af8",
+                "srcKUID": "u887bf893c7b47a49bdcd342f06d9fa9",
+                "wType": "FlexContainer"
+            },
+            "centerX": {
+                "Default": {
+                    "type": "string",
+                    "value": ""
+                }
+            },
+            "centerY": {
+                "Default": {
+                    "type": "string",
+                    "value": "50.49%"
+                }
+            },
+            "isVisible": false,
+            "left": {
+                "Default": {
+                    "type": "string",
+                    "value": ""
+                }
+            },
+            "responsiveData": {
+                "b3": {
+                    "centerX": {
+                        "type": "string",
+                        "value": ""
+                    },
+                    "centerY": {
+                        "type": "string",
+                        "value": ""
+                    },
+                    "isVisible": true,
+                    "left": {
+                        "type": "string",
+                        "value": "0"
+                    },
+                    "top": {
+                        "type": "string",
+                        "value": "0"
+                    }
+                }
+            },
+            "right": {
+                "Default": {
+                    "type": "string",
+                    "value": "32dp"
+                }
+            },
+            "top": {
+                "Default": {
+                    "type": "number",
+                    "value": ""
+                }
+            },
+            "width": {
+                "Default": {
+                    "type": "string",
+                    "value": "77.92%"
+                }
+            }
+        },
+        "flxReload": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "d9cbbdfc7ce345c8aec028b374ccfd0d",
+                "srcKUID": "ufd2349284e941fb937257cd63e34d55",
+                "wType": "FlexContainer"
+            },
+            "centerX": {
+                "Default": {
+                    "type": "string",
+                    "value": ""
+                }
+            },
+            "left": {
+                "Default": {
+                    "type": "string",
+                    "value": "0dp"
+                }
+            },
+            "responsiveData": {}
+        },
+        "flxReloadeSections": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "f51b791bcca3416d84515cbfaddc1846",
+                "srcKUID": "u5099912ca0042d9a4134ec39e76ae96",
+                "wType": "FlexContainer"
+            },
+            "centerX": {
+                "Default": {
+                    "type": "number",
+                    "value": ""
+                }
+            },
+            "centerY": {
+                "Default": {
+                    "type": "string",
+                    "value": "50%"
+                }
+            },
+            "left": {
+                "Default": {
+                    "type": "string",
+                    "value": "10dp"
+                }
+            },
+            "responsiveData": {
+                "b3": {
+                    "centerX": {
+                        "type": "string",
+                        "value": ""
+                    },
+                    "centerY": {
+                        "type": "string",
+                        "value": ""
+                    },
+                    "left": {
+                        "type": "string",
+                        "value": "8dp"
+                    },
+                    "top": {
+                        "type": "string",
+                        "value": "8dp"
+                    }
+                }
+            },
+            "top": {
+                "Default": {
+                    "type": "string",
+                    "value": "0"
+                }
+            }
+        },
+        "flxRightContainer": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "e05e293bfa0f464ab59828e37cc4b482",
+                "srcKUID": "u655ae08a5d44b30b3f52cb20e7ae8f3",
+                "wType": "FlexContainer"
+            },
+            "autogrowMode": {
+                "Default": 0
+            },
+            "centerX": {
+                "Default": {
+                    "type": "string",
+                    "value": ""
+                }
+            },
+            "height": {
+                "Default": {
+                    "type": "string",
+                    "value": "68dp"
+                }
+            },
+            "left": {
+                "Default": {
+                    "type": "string",
+                    "value": ""
+                }
+            },
+            "responsiveData": {
+                "b3": {
+                    "centerX": {
+                        "type": "string",
+                        "value": ""
+                    },
+                    "height": {
+                        "type": "string",
+                        "value": "34dp"
+                    },
+                    "left": {
+                        "type": "string",
+                        "value": "18dp"
+                    },
+                    "top": null
+                }
+            },
+            "right": {
+                "Default": {
+                    "type": "string",
+                    "value": "0dp"
+                }
+            },
+            "top": {
+                "Default": {
+                    "type": "string",
+                    "value": "0dp"
+                }
+            }
+        },
+        "flxSeparatorLine": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "g2ef6745a82c47d7968f00ac400e3b86",
+                "srcKUID": "uf38e7c7ae85486780b2f4c6dae15466",
+                "wType": "FlexContainer"
+            },
+            "isVisible": false,
+            "responsiveData": {}
+        },
+        "flxTopContainer": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "c7e800896612405a81c59a1e1aa8869a",
+                "srcKUID": "ucb3d6dfbe814d27ae169b2d95244749",
+                "wType": "FlexContainer"
+            },
+            "centerX": {
+                "Default": {
+                    "type": "number",
+                    "value": ""
+                }
+            },
+            "left": {
+                "Default": {
+                    "type": "string",
+                    "value": "0dp"
+                }
+            },
+            "responsiveData": {
+                "b3": {
+                    "centerX": {
+                        "type": "string",
+                        "value": ""
+                    },
+                    "left": {
+                        "type": "string",
+                        "value": ""
+                    },
+                    "right": {
+                        "type": "string",
+                        "value": "0dp"
+                    }
+                }
+            },
+            "right": {
+                "Default": {
+                    "type": "number",
+                    "value": ""
+                }
+            }
+        },
+        "imgCheckBox": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "b1bf538d349a424cbf07f880910522f8",
+                "srcKUID": "ue4cb0bbf1254a33b717abee294ca68a",
+                "wType": "Image"
+            },
+            "isVisible": false,
+            "responsiveData": {},
+            "src": "uncheck.png"
+        },
+        "imgDelete": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "a31bdfbe7a9e455dbc8b746918a4197d",
+                "srcKUID": "u9c49e235e8c443db0e4eeeececa501f",
+                "wType": "Image"
+            }
+        },
+        "imgDown": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "a72ec6081eae42aaa644ed437c21aff7",
+                "srcKUID": "u9f72f59df85447fba693ff5afa0927c",
+                "wType": "Image"
+            },
+            "isVisible": false,
+            "responsiveData": {},
+            "src": "downbriicon.png"
+        },
+        "imgReload": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "ha2425cd22574a9a9e421f0c91ac8e6a",
+                "srcKUID": "u292ae2c840249cda5fa0d9cd4729b9c",
+                "wType": "Image"
+            },
+            "centerX": {
+                "Default": {
+                    "type": "string",
+                    "value": ""
+                }
+            },
+            "left": {
+                "Default": {
+                    "type": "string",
+                    "value": "0dp"
+                }
+            },
+            "responsiveData": {},
+            "src": "reloadbri.png"
+        },
+        "lblDas": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "j5f12517cfd54fb992eaa51ee1a1bfdc",
+                "srcKUID": "ue54fde58c0944da832123ce2f4f5572",
+                "wType": "Label"
+            }
+        },
+        "lblDelete": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "cd985fde06d64b198563b1bfdc9b2e16",
+                "srcKUID": "u10154e0d66b44d48ae19cebbd8e5ec1",
+                "wType": "Label"
+            }
+        },
+        "lblEmptyTrashNow": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "d922dbc1350f4caf9b597b0173ca1771",
+                "srcKUID": "u9c90127a00b497d83aef1cd1e90188c",
+                "wType": "Label"
+            }
+        },
+        "lblForm": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "b8d19c46ab734b48ac1b87e3f29d10b9",
+                "srcKUID": "u4c419d3372b41c6a5848625127b1a32",
+                "wType": "Label"
+            },
+            "responsiveData": {},
+            "text": "From"
+        },
+        "lblNumFirst": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "j8124546650d43d3a961f525b7624188",
+                "srcKUID": "u34c55fa62f14a819fe5b3710cc95a28",
+                "wType": "Label"
+            }
+        },
+        "lblPageCount": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "g0873ebabc89450f833458b551701bd8",
+                "srcKUID": "u06222b4fc5e4ca5aac70c71df6dc8bb",
+                "wType": "Label"
+            },
+            "responsiveData": {
+                "b3": {
+                    "text": "135"
+                }
+            },
+            "text": "135"
+        },
+        "lblReload": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "ee67df09a7734664960fc23117abe897",
+                "srcKUID": "u7cafdb34f14452fb0146e386b30add2",
+                "wType": "Label"
+            },
+            "responsiveData": {
+                "b1": {
+                    "text": ""
+                }
+            },
+            "text": "Reload"
+        },
+        "messageList": {
+            "__events__": {},
+            "__info__": {
+                "isRoot": true,
+                "kuid": "df3e4df4de0743db8e2c92cc80e67571",
+                "srcKUID": "uc090039e8d9449391f36b1dc5ba5bcf",
+                "wType": "FlexContainer"
+            },
+            "autogrowMode": {
+                "Default": 0
+            },
+            "height": {
+                "Default": {
+                    "type": "string",
+                    "value": "100%"
+                }
+            },
+            "responsiveData": {
+                "b2": {
+                    "height": null
+                },
+                "b3": {
+                    "height": null
+                }
+            }
+        },
+        "segDetails": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "e0860d800f594fe5b178e94db9a2d3a4",
+                "srcKUID": "u01adb34c53a426a8380263d0841aa2b",
+                "wType": "Segment"
+            }
+        }
+    },
+    "desktopweb": {},
+    "enablescrolling": true,
+    "id": "messageList",
+    "info": null,
+    "ipad": {},
+    "iphone": {},
+    "iscustomlayout": false,
+    "isdatareferenced": false,
+    "isvisible": true,
+    "kuid": "df3e4df4de0743db8e2c92cc80e67571",
+    "layouttype": 4,
+    "masterType": 0,
+    "name": "kony.ui.UserWidgetInstance",
+    "parent": "flxMessageListHeader",
+    "pf": "frmOutboxMessage",
+    "responsiveData": {
+        "b2": {
+            "height": null
+        },
+        "b3": {
+            "height": null
+        }
+    },
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "retainflowhorizontalalignment": false,
+    "snapgridsize": 10,
+    "snaptogrid": true,
+    "sourceUserWidget": "uc090039e8d9449391f36b1dc5ba5bcf",
+    "spabb": {},
+    "tabrcandroid": {},
+    "vizProps": {
+        "hidewidgethierarchy": false
+    },
+    "wType": "UserWidgetInstance",
+    "zindex": 1
+}

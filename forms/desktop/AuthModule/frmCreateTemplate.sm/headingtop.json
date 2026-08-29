@@ -1,0 +1,243 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizUserWidget",
+    "DNDConfig": null,
+    "_children_": [],
+    "_height_": {
+        "type": "ref",
+        "value": "preferred"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 1,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_percent_": true,
+    "_skin_": "s89853aafd734b5ebabd17a7d5b2844c",
+    "_top_": {
+        "type": "string",
+        "value": "24dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "94%"
+    },
+    "android": {},
+    "androidwearos": {},
+    "areflexpropsreferenced": false,
+    "autogrowmode": 1,
+    "canUpdateUI": true,
+    "centerx": {
+        "type": "string",
+        "value": "50%"
+    },
+    "clipbounds": false,
+    "containerweight": 0,
+    "dataDiffs": {
+        "flxLeftContainer": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "a7a6cdea2f5c42758935fe77f520f1a2",
+                "srcKUID": "f9d66d54d33e491f843877286735cbb3",
+                "wType": "FlexContainer"
+            },
+            "centerX": {
+                "Default": {
+                    "type": "string",
+                    "value": ""
+                }
+            },
+            "left": {
+                "Default": {
+                    "type": "string",
+                    "value": "0dp"
+                }
+            },
+            "responsiveData": {}
+        },
+        "flxLine": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "f97fb4232eb44b20a51256ba65842c5d",
+                "srcKUID": "b7103cddfa50465ea02a28855910cd68",
+                "wType": "FlexContainer"
+            },
+            "centerX": {
+                "Default": {
+                    "type": "string",
+                    "value": ""
+                }
+            },
+            "left": {
+                "Default": {
+                    "type": "string",
+                    "value": "0%"
+                }
+            },
+            "responsiveData": {}
+        },
+        "flxSetRol": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "f80071f8184249f585424985692dcb34",
+                "srcKUID": "f6cb7e4ee2774f2f8f1be7dfa8ef417b",
+                "wType": "FlexContainer"
+            },
+            "isVisible": false,
+            "responsiveData": {}
+        },
+        "flxTopContainer": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "c7c339234da940939c5d167ed75a567e",
+                "srcKUID": "i3662b52186944c2bc336d9231346e12",
+                "wType": "FlexContainer"
+            },
+            "responsiveData": {},
+            "width": {
+                "Default": {
+                    "type": "string",
+                    "value": "99%"
+                }
+            }
+        },
+        "headingtop": {
+            "__events__": {},
+            "__info__": {
+                "isRoot": true,
+                "kuid": "b3bf6dda3a4448b9a465c2d3aecf9179",
+                "srcKUID": "a6c63e1a9122416d92d2068b68c37bf5",
+                "wType": "FlexContainer"
+            },
+            "autogrowMode": {
+                "Default": 1
+            },
+            "centerX": {
+                "Default": {
+                    "type": "string",
+                    "value": "50%"
+                }
+            },
+            "height": {
+                "Default": {
+                    "type": "ref",
+                    "value": "preferred"
+                }
+            },
+            "isVisible": true,
+            "left": {
+                "Default": {
+                    "type": "string",
+                    "value": "0dp"
+                }
+            },
+            "responsiveData": {
+                "b3": {
+                    "width": {
+                        "type": "string",
+                        "value": "93%"
+                    }
+                }
+            },
+            "top": {
+                "Default": {
+                    "type": "string",
+                    "value": "24dp"
+                }
+            },
+            "width": {
+                "Default": {
+                    "type": "string",
+                    "value": "94%"
+                }
+            }
+        },
+        "imgAdd": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "e54f19111e204856b8b7d2e90111b958",
+                "srcKUID": "ee159e45930b4a55841de34b4dbf3621",
+                "wType": "Image"
+            }
+        },
+        "lblEdit": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "d13df421ad5a468c90ee9b041b0f8222",
+                "srcKUID": "e6f33f617638430199e164c9b56cc5b3",
+                "wType": "Label"
+            }
+        },
+        "lblUsersList": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "ifef99dca10b416d928c20e663723072",
+                "srcKUID": "aad0e88e88cb4e5e8b4ddd149edb0f57",
+                "wType": "Label"
+            },
+            "responsiveData": {},
+            "text": "Add New Email Template"
+        }
+    },
+    "desktopweb": {},
+    "enablescrolling": true,
+    "id": "headingtop",
+    "info": null,
+    "ipad": {},
+    "iphone": {},
+    "iscustomlayout": false,
+    "isdatareferenced": false,
+    "isvisible": true,
+    "kiosk": {},
+    "kuid": "b3bf6dda3a4448b9a465c2d3aecf9179",
+    "layouttype": 2,
+    "masterType": 0,
+    "name": "kony.ui.UserWidgetInstance",
+    "parent": "flxTemplateContainer",
+    "pf": "frmCreateTemplate",
+    "responsiveData": {
+        "b3": {
+            "width": {
+                "type": "string",
+                "value": "93%"
+            }
+        }
+    },
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "retainflowhorizontalalignment": false,
+    "snapgridsize": 10,
+    "snaptogrid": true,
+    "sourceUserWidget": "a6c63e1a9122416d92d2068b68c37bf5",
+    "spa": {},
+    "spaan": {},
+    "spaandroidtablet": {},
+    "spabb": {},
+    "spaip": {},
+    "spaipad": {},
+    "spamobile": {},
+    "spatablet": {},
+    "spawindowstablet": {},
+    "spawinphone8": {},
+    "tabrcandroid": {},
+    "vizProps": {
+        "hidewidgethierarchy": false
+    },
+    "wType": "UserWidgetInstance",
+    "windows10": {},
+    "windows8": {},
+    "winphone10": {},
+    "winphone8": {},
+    "zindex": 1
+}

@@ -1,0 +1,24 @@
+{
+    "AS_Form_a90b964970264b1e96e2dd9901d7692a": {
+        "id": "AS_Form_a90b964970264b1e96e2dd9901d7692a",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "frmLogin",
+            "type": "forms",
+            "platform": "",
+            "KUID": "fefce05704eb402680867e86ed500e70"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "ADD_SNIPPET__jeae6f09a4424bcfb98aceb7cc5188ab",
+            "type": "ADD_SNIPPET",
+            "codeSnippet": "kony.sdk.util.deleteSSOToken();\nkony.sdk.util.deleteSSOTokenForProvider(\"KonyBankingAdminConsoleIdentityService\");",
+            "parentId": null,
+            "callbackType": null
+        }]
+    }
+}

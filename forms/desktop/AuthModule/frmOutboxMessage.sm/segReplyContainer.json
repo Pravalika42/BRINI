@@ -1,0 +1,583 @@
+{
+    "@class": "com.kony.gen.viz.model.container.KVizSegment2",
+    "DNDConfig": null,
+    "_data_": [
+        {
+            "btnReply": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "      Reply"
+            },
+            "imgPDF": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": "pdfone.png"
+            },
+            "imgPDFFive": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": "pdftwo.png"
+            },
+            "imgPDFFour": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": "pdftwo.png"
+            },
+            "imgPDFThree": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": "pdftwo.png"
+            },
+            "imgPDFTwo": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": "pdftwo.png"
+            },
+            "imgReplyIcon": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": "replywhitebri.png"
+            },
+            "imgUp": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": "listboxarw.png"
+            },
+            "imgdown": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": "listboxarw.png"
+            },
+            "lblAttachments": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "2 Attachment"
+            },
+            "lblBRINYA": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "Paramitha ayuningtyas"
+            },
+            "lblDaye": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "(Yesterday)"
+            },
+            "lblDearCustomer": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "Dear Customer,"
+            },
+            "lblDownload": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "Download All"
+            },
+            "lblMB": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "1.5 MB"
+            },
+            "lblMBDeatils": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "1.5 MB"
+            },
+            "lblMBDetailsFive": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "1.5 MB"
+            },
+            "lblMBDetailsFour": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "1.5 MB"
+            },
+            "lblMBDetailsThree": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "1.5 MB"
+            },
+            "lblMail": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "<paramithaayu@gmail.com>"
+            },
+            "lblName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "B"
+            },
+            "lblPDFName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "Lorem ipsum - dolor sit.pdf"
+            },
+            "lblPDFNameFive": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "Lorem ipsum - dolor sit.pdf"
+            },
+            "lblPDFNameFour": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "Lorem ipsum - dolor sit.pdf"
+            },
+            "lblPDFNameThree": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "Lorem ipsum - dolor sit.pdf"
+            },
+            "lblPDFNameTwo": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "Lorem ipsum - dolor sit.pdf"
+            },
+            "lblRegards": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "Regards,"
+            },
+            "lblTeamBRINYA": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "Team BRINYA"
+            },
+            "lblTime": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "4:23"
+            },
+            "lblTimeing": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "am"
+            },
+            "lblTransferDetails": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "Lorem ipsum dolor sit amet consectetur. Est sit vitae tincidunt sollicitudin suscipit habitant aliquam. Facilisi nulla netus venenatis dictum urna fames viverra bibendum venenatis. Tortor vitae vel ornare eget hac semper enim facilisis. Facilisi nulla netus venenatis dictum urna fames viverra bibendum venenatis. Tortor vitae vel ornare eget hac semper enim facilisis."
+            },
+            "lblUserId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "Label"
+            },
+            "lblUserIdName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "USER ID:"
+            }
+        }
+    ],
+    "_height_": {
+        "type": "ref",
+        "value": "preferred"
+    },
+    "_indicator_": "none",
+    "_left_": {
+        "type": "string",
+        "value": "0"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 2,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_top_": {
+        "type": "string",
+        "value": "0"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "autogrowmode": 1,
+    "canUpdateUI": true,
+    "containerweight": 100,
+    "counter": "00",
+    "disabledSkins": {
+        "rowFocusSkin": "s9390d2110f041d095cd62ef43994e85",
+        "rowSkin": "sbb55a438fb9414f9b564da51e56c576",
+        "sectionHeaderSkin": "scf74ef8d9ad409fb5c28675b918d32b"
+    },
+    "focusedindex": null,
+    "focuseditem": null,
+    "groupcells": false,
+    "hasSections": false,
+    "id": "segReplyContainer",
+    "info": null,
+    "ipad": {
+        "psp": {
+            "indicator": "rowselect"
+        }
+    },
+    "iphone": {
+        "psp": {
+            "indicator": "rowselect"
+        }
+    },
+    "iscustomlayout": false,
+    "isvisible": true,
+    "kuid": "d9f0c3d7a7af417aa8824ee96cc81f2a",
+    "masterdata": {},
+    "name": "kony.ui.SegmentedUI2",
+    "needpageindicator": true,
+    "pageoffdotimage": "pageoffdot.png",
+    "pageondotimage": "pageondot.png",
+    "paginationconfig": {
+        "position": "bottom"
+    },
+    "parent": "flxReplyMessageContainer",
+    "pf": "frmOutboxMessage",
+    "responsiveData": {
+        "b1": {
+            "data": [
+                {
+                    "btnReply": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "imgPDF": {
+                        "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                        "src": ""
+                    },
+                    "imgPDFFive": {
+                        "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                        "src": ""
+                    },
+                    "imgPDFFour": {
+                        "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                        "src": ""
+                    },
+                    "imgPDFThree": {
+                        "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                        "src": ""
+                    },
+                    "imgPDFTwo": {
+                        "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                        "src": ""
+                    },
+                    "imgReplyIcon": {
+                        "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                        "src": ""
+                    },
+                    "imgUp": {
+                        "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                        "src": ""
+                    },
+                    "imgdown": {
+                        "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                        "src": ""
+                    },
+                    "lblAttachments": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblBRINYA": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblDaye": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblDearCustomer": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblDownload": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblMB": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblMBDeatils": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblMBDetailsFive": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblMBDetailsFour": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblMBDetailsThree": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblMail": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblName": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblPDFName": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblPDFNameFive": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblPDFNameFour": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblPDFNameThree": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblPDFNameTwo": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblRegards": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblTeamBRINYA": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblTime": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblTimeing": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblTransferDetails": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblUserId": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblUserIdName": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    }
+                }
+            ]
+        },
+        "b4": {
+            "data": [
+                {
+                    "btnReply": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "imgPDF": {
+                        "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                        "src": ""
+                    },
+                    "imgPDFFive": {
+                        "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                        "src": ""
+                    },
+                    "imgPDFFour": {
+                        "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                        "src": ""
+                    },
+                    "imgPDFThree": {
+                        "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                        "src": ""
+                    },
+                    "imgPDFTwo": {
+                        "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                        "src": ""
+                    },
+                    "imgReplyIcon": {
+                        "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                        "src": ""
+                    },
+                    "imgUp": {
+                        "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                        "src": ""
+                    },
+                    "imgdown": {
+                        "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                        "src": ""
+                    },
+                    "lblAttachments": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblBRINYA": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblDaye": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblDearCustomer": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblDownload": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblMB": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblMBDeatils": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblMBDetailsFive": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblMBDetailsFour": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblMBDetailsThree": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblMail": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblName": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblPDFName": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblPDFNameFive": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblPDFNameFour": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblPDFNameThree": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblPDFNameTwo": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblRegards": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblTeamBRINYA": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblTime": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblTimeing": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblTransferDetails": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblUserId": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblUserIdName": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    }
+                }
+            ]
+        }
+    },
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "retainselection": false,
+    "rowTemplateId": "b41905bf3d8d4fde965ae9e1d2dfbfff",
+    "rowcounter": 0,
+    "rowtemplate": "flxInbox",
+    "screenlevelwidget": false,
+    "seccounter": 0,
+    "sectionHeaderTemplateId": null,
+    "selectedRows": null,
+    "selectedState": false,
+    "selectedindex": null,
+    "selectedindices": null,
+    "selecteditems": null,
+    "selectedsectionindex": 0,
+    "selectionbehavior": "default",
+    "separatorrequired": false,
+    "showscrollbars": false,
+    "viewtype": "tableview",
+    "vizProps": {},
+    "wType": "Segment",
+    "widgetalignment": 5,
+    "widgetdatamap": {
+        "btnReply": "btnReply",
+        "flxAttachments": "flxAttachments",
+        "flxAttachmentsCont": "flxAttachmentsCont",
+        "flxBasic": "flxBasic",
+        "flxBtnReply": "flxBtnReply",
+        "flxDetails": "flxDetails",
+        "flxDetailsFive": "flxDetailsFive",
+        "flxDetailsFour": "flxDetailsFour",
+        "flxDetailsThree": "flxDetailsThree",
+        "flxDetailsTop": "flxDetailsTop",
+        "flxDetailsTwo": "flxDetailsTwo",
+        "flxFive": "flxFive",
+        "flxFour": "flxFour",
+        "flxInbox": "flxInbox",
+        "flxInearContainer": "flxInearContainer",
+        "flxInearContainner": "flxInearContainner",
+        "flxInearUploadDocTwo": "flxInearUploadDocTwo",
+        "flxLeftHeadingConatiner": "flxLeftHeadingConatiner",
+        "flxLine": "flxLine",
+        "flxLineFirst": "flxLineFirst",
+        "flxLineTwo": "flxLineTwo",
+        "flxMain": "flxMain",
+        "flxMainContainer": "flxMainContainer",
+        "flxMessage": "flxMessage",
+        "flxMessagesContainer": "flxMessagesContainer",
+        "flxReplyButton": "flxReplyButton",
+        "flxSpace": "flxSpace",
+        "flxSpaceTwo": "flxSpaceTwo",
+        "flxThree": "flxThree",
+        "flxTime": "flxTime",
+        "flxTopHeading": "flxTopHeading",
+        "flxTransferMyDetails": "flxTransferMyDetails",
+        "flxUploadDoc": "flxUploadDoc",
+        "flxUploadDocuments": "flxUploadDocuments",
+        "flxUploadDocumentsFive": "flxUploadDocumentsFive",
+        "flxUploadDocumentsFour": "flxUploadDocumentsFour",
+        "flxUploadDocumentsThree": "flxUploadDocumentsThree",
+        "flxUploadDocumentsTwo": "flxUploadDocumentsTwo",
+        "flxUploadFive": "flxUploadFive",
+        "flxUploadFour": "flxUploadFour",
+        "flxUserId": "flxUserId",
+        "imgPDF": "imgPDF",
+        "imgPDFFive": "imgPDFFive",
+        "imgPDFFour": "imgPDFFour",
+        "imgPDFThree": "imgPDFThree",
+        "imgPDFTwo": "imgPDFTwo",
+        "imgReplyIcon": "imgReplyIcon",
+        "imgUp": "imgUp",
+        "imgdown": "imgdown",
+        "lblAttachments": "lblAttachments",
+        "lblBRINYA": "lblBRINYA",
+        "lblDaye": "lblDaye",
+        "lblDearCustomer": "lblDearCustomer",
+        "lblDownload": "lblDownload",
+        "lblMB": "lblMB",
+        "lblMBDeatils": "lblMBDeatils",
+        "lblMBDetailsFive": "lblMBDetailsFive",
+        "lblMBDetailsFour": "lblMBDetailsFour",
+        "lblMBDetailsThree": "lblMBDetailsThree",
+        "lblMail": "lblMail",
+        "lblName": "lblName",
+        "lblPDFName": "lblPDFName",
+        "lblPDFNameFive": "lblPDFNameFive",
+        "lblPDFNameFour": "lblPDFNameFour",
+        "lblPDFNameThree": "lblPDFNameThree",
+        "lblPDFNameTwo": "lblPDFNameTwo",
+        "lblRegards": "lblRegards",
+        "lblTeamBRINYA": "lblTeamBRINYA",
+        "lblTime": "lblTime",
+        "lblTimeing": "lblTimeing",
+        "lblTransferDetails": "lblTransferDetails",
+        "lblUserId": "lblUserId",
+        "lblUserIdName": "lblUserIdName"
+    }
+}

@@ -1,0 +1,168 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizUserWidget",
+    "DNDConfig": null,
+    "_children_": [],
+    "_height_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 1,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_percent_": true,
+    "_skin_": "s89853aafd734b5ebabd17a7d5b2844c",
+    "_top_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "areflexpropsreferenced": false,
+    "autogrowmode": 0,
+    "canUpdateUI": true,
+    "clipbounds": false,
+    "containerweight": 0,
+    "dataDiffs": {
+        "flxPaginationContent": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "b7c7c6ab54884d96b948dd05dc979b76",
+                "srcKUID": "e35f15f00e67471e90f70f9c40e5beb4",
+                "wType": "FlexContainer"
+            }
+        },
+        "imgFirstPage": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "aacfcb59eff243169594d512ba95e603",
+                "srcKUID": "ddb61c8949bf4c0d8d2fb4f2461fe354",
+                "wType": "Image"
+            }
+        },
+        "imgLastPage": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "c3196bdaffbb4aba9c7d15517e588ef7",
+                "srcKUID": "g97e0026144a4173b6c7dbf09e330b96",
+                "wType": "Image"
+            }
+        },
+        "imgNextPage": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "cf2aaf2c75944a4887828b60f3e0e976",
+                "srcKUID": "ff2e681a99fb4838b66950462140c2d4",
+                "wType": "Image"
+            }
+        },
+        "imgPreviousPage": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "e158fd40ae0a475c8f974989634c0592",
+                "srcKUID": "ae738cf66efc42cea4457c134d6a49f8",
+                "wType": "Image"
+            }
+        },
+        "lblPage1": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "beaf24e65c0d4350ad39c72e57d07056",
+                "srcKUID": "a963508742c44fa3b4165b09fb984bd9",
+                "wType": "Label"
+            }
+        },
+        "lblPage2": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "ib106a233f6a4e72a221c0275acaaf4e",
+                "srcKUID": "j4d8592327c2478189536fef0f0de462",
+                "wType": "Label"
+            }
+        },
+        "lblPage3": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "d14cb46452b24ae1babed0272f79b6d5",
+                "srcKUID": "ha5550dabc644de6b2dbffa98838160e",
+                "wType": "Label"
+            }
+        },
+        "lblPage4": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "dfa32b11b8af4bc2922a1588a82c277e",
+                "srcKUID": "j7a835df1ebc43f69eb6b2f559f79f07",
+                "wType": "Label"
+            }
+        },
+        "lblPage5": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "idc8b33f49b94236a43b734a4b67f29a",
+                "srcKUID": "bba16c3729b84e5dafcb4b77a7ebfdc7",
+                "wType": "Label"
+            }
+        },
+        "lblPage6": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "f4bd356d80d248dd9e05329c5f287f33",
+                "srcKUID": "c06ea8bf7d1c458495876f75cd04a983",
+                "wType": "Label"
+            }
+        },
+        "lblPage7": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "ea13b98be413470f939f867ad8502b60",
+                "srcKUID": "fb5b79f0bd9f4127a22e64fe9c2916cd",
+                "wType": "Label"
+            }
+        },
+        "pagination": {
+            "__events__": {},
+            "__info__": {
+                "isRoot": true,
+                "kuid": "bd58f3343639409f96c823efb6c503ec",
+                "srcKUID": "c8c0e19bf71b4787bae239e1b8169c00",
+                "wType": "FlexContainer"
+            }
+        }
+    },
+    "enablescrolling": true,
+    "id": "pagination",
+    "info": null,
+    "iscustomlayout": false,
+    "isdatareferenced": false,
+    "isvisible": true,
+    "kuid": "bd58f3343639409f96c823efb6c503ec",
+    "layouttype": 2,
+    "masterType": 0,
+    "name": "kony.ui.UserWidgetInstance",
+    "parent": "flxPagenations",
+    "pf": "frmInboxMessages",
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "retainflowhorizontalalignment": false,
+    "snapgridsize": 10,
+    "snaptogrid": true,
+    "sourceUserWidget": "c8c0e19bf71b4787bae239e1b8169c00",
+    "wType": "UserWidgetInstance",
+    "zindex": 1
+}

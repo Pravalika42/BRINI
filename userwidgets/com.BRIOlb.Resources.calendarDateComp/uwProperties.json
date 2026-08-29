@@ -1,0 +1,241 @@
+{
+    "classname": "calendarDateComp",
+    "definitions": {
+        "apis": {
+            "custom": [
+                {
+                    "group": "General",
+                    "kuid": "df9fa3a6adee44e4823885f5dd45ed23",
+                    "paramList": [],
+                    "propertyKey": "setContext",
+                    "pw": {
+                        "displayName": "setContext",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "uf1db9f48f264c5c8897eaf75028861d",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "jadb4f63cb314b838eced223c29c4fce",
+                    "paramList": [],
+                    "propertyKey": "resetDate",
+                    "pw": {
+                        "displayName": "resetDate",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "uf1db9f48f264c5c8897eaf75028861d",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "ha4b79d59bf4400e92ee58aef8fd61e2",
+                    "paramList": [],
+                    "propertyKey": "showFieldError",
+                    "pw": {
+                        "displayName": "showFieldError",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "uf1db9f48f264c5c8897eaf75028861d",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "ha06c541a5c64c839364aa7f63e8a920",
+                    "paramList": [],
+                    "propertyKey": "setData",
+                    "pw": {
+                        "displayName": "setData",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "uf1db9f48f264c5c8897eaf75028861d",
+                    "type": "event"
+                }
+            ],
+            "passthrough": []
+        },
+        "events": {
+            "custom": [],
+            "passthrough": [
+                {
+                    "access": "Enable",
+                    "group": "General",
+                    "kuid": "f7985f56918f49a8b301549127a4a8f1",
+                    "originalPropertyKey": "preShow",
+                    "propertyIndex": 1,
+                    "propertyKey": "preShow",
+                    "pw": {
+                        "access": "readwrite",
+                        "category": "action",
+                        "displayName": "preShow",
+                        "srcWidget": "calendarDateComp",
+                        "type": "action",
+                        "uiRepresentation": "Label-Label-Button-Button",
+                        "wType": "FlexContainer"
+                    },
+                    "srcWgtKUID": "uf1db9f48f264c5c8897eaf75028861d",
+                    "translateAtInstance": false
+                },
+                {
+                    "access": "Enable",
+                    "group": "General",
+                    "kuid": "be1c6fedf3a44766ae6161a3fe819c54",
+                    "originalPropertyKey": "onSelection",
+                    "propertyIndex": 2,
+                    "propertyKey": "sendDate",
+                    "pw": {
+                        "access": "readwrite",
+                        "category": "action",
+                        "displayName": "sendDate",
+                        "srcWidget": "clnDate",
+                        "type": "action",
+                        "uiRepresentation": "Label-Label-Button-Button",
+                        "wType": "Calendar"
+                    },
+                    "srcWgtKUID": "u0a620ada34b49de9a9a82e3acbc7d48",
+                    "translateAtInstance": false
+                }
+            ]
+        },
+        "groups": {
+            "apis": [
+                "General"
+            ],
+            "events": [],
+            "properties": [],
+            "widgets": []
+        },
+        "properties": {
+            "custom": [
+                {
+                    "access": "Write",
+                    "defaultValue": "i18n",
+                    "group": "General",
+                    "kuid": "hefac322b7bb4aa8913f9c3de307247d",
+                    "originalPropertyKey": "lblDate",
+                    "orignalPropertyType": "custom",
+                    "propertyIndex": 2,
+                    "propertyKey": "lblDate",
+                    "pw": {
+                        "dependencyConditions": {},
+                        "displayName": "Label Date",
+                        "toolTip": "i18n",
+                        "uiRepresentation": "Label-Textbox"
+                    },
+                    "srcWgtKUID": "uf1db9f48f264c5c8897eaf75028861d",
+                    "type": "string",
+                    "value": ""
+                },
+                {
+                    "access": "Write",
+                    "defaultValue": "i18n",
+                    "group": "General",
+                    "kuid": "a146eea3a63c457fab1045248768ad6a",
+                    "originalPropertyKey": "clnPlaceholder",
+                    "orignalPropertyType": "custom",
+                    "propertyIndex": 3,
+                    "propertyKey": "clnPlaceholder",
+                    "pw": {
+                        "dependencyConditions": {},
+                        "displayName": "Calendar place hoder",
+                        "toolTip": "i18n",
+                        "uiRepresentation": "Label-Textbox"
+                    },
+                    "srcWgtKUID": "uf1db9f48f264c5c8897eaf75028861d",
+                    "type": "string",
+                    "value": ""
+                },
+                {
+                    "access": "Write",
+                    "defaultValue": "i18n",
+                    "group": "General",
+                    "kuid": "c770dcf2b4264fb39d8aea87140306e9",
+                    "originalPropertyKey": "lblError",
+                    "orignalPropertyType": "custom",
+                    "propertyIndex": 4,
+                    "propertyKey": "lblError",
+                    "pw": {
+                        "dependencyConditions": {},
+                        "displayName": "Label Error",
+                        "toolTip": "i18n",
+                        "uiRepresentation": "Label-Textbox"
+                    },
+                    "srcWgtKUID": "uf1db9f48f264c5c8897eaf75028861d",
+                    "type": "string",
+                    "value": ""
+                }
+            ],
+            "passthrough": [
+                {
+                    "access": "Enable",
+                    "group": "General",
+                    "kuid": "h76f64ed8ec4415fafbf4e7e83028b5e",
+                    "originalPropertyKey": "i18n_text",
+                    "propertyIndex": 1,
+                    "propertyKey": "i18ntext",
+                    "pw": {
+                        "access": "constructor",
+                        "category": "look",
+                        "dependencyConditions": {},
+                        "dependentKeys": [
+                            "text"
+                        ],
+                        "dependentKeysKUIDs": [
+                            "h29bbb5a64be4ef093fc2accf7cecc5f"
+                        ],
+                        "displayName": "Text i18",
+                        "isHiddenInTool": false,
+                        "srcWidget": "lblDate",
+                        "type": "enum",
+                        "uiRepresentation": "Label-Combobox",
+                        "wType": "Label"
+                    },
+                    "srcWgtKUID": "u1e71d69ae164a1392dde9492233be6f"
+                },
+                {
+                    "access": "Enable",
+                    "group": "General",
+                    "kuid": "j197f32f01234fc7bdd190232b77efeb",
+                    "originalPropertyKey": "placeholder",
+                    "propertyIndex": 1,
+                    "propertyKey": "placeholder",
+                    "pw": {
+                        "access": "readwrite",
+                        "category": "widget",
+                        "defaultValue": "",
+                        "dependencyConditions": {},
+                        "dependentKeysKUIDs": null,
+                        "displayName": "Placeholder",
+                        "forkablePlatforms": {
+                            "desktop": [],
+                            "mobile": [],
+                            "tablet": []
+                        },
+                        "isHiddenInTool": false,
+                        "srcWidget": "clnDate",
+                        "type": "string",
+                        "uiConfig": {
+                            "Button": {
+                                "dataRetrieverId": "Forked-Text",
+                                "dataUpdaterId": "Forked-Text",
+                                "popupId": "Forked-Text",
+                                "type": "ForkPopupBtn"
+                            },
+                            "Label": {},
+                            "Textbox": {}
+                        },
+                        "uiRepresentation": "Label-Textbox-Button",
+                        "wType": "Calendar"
+                    },
+                    "srcWgtKUID": "u0a620ada34b49de9a9a82e3acbc7d48"
+                }
+            ]
+        },
+        "widgets": {
+            "expose": [],
+            "passthrough": []
+        }
+    },
+    "namespace": "com.BRIOlb.Resources",
+    "version": "1.0.0"
+}

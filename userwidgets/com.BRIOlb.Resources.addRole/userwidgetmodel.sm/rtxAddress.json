@@ -1,0 +1,62 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizRichText",
+    "DNDConfig": null,
+    "_height_": {
+        "type": "ref",
+        "value": "preferred"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "24dp"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_skin_": "saba45c07742466fad00ce6748ae7df1",
+    "_text_": "Address Line 1 <label style=\"color:#FF0000\">*</label>\n",
+    "_top_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "91.35%"
+    },
+    "_wrapping_": 2,
+    "canUpdateUI": true,
+    "centerx": {
+        "type": "string",
+        "value": "50%"
+    },
+    "containerweight": 100,
+    "contentalignment": 4,
+    "id": "rtxAddress",
+    "info": null,
+    "iscustomlayout": false,
+    "isvisible": true,
+    "kuid": "ue4da7af6a3947d281e10a45f77d5b76",
+    "linkskin": "s3d710417b294a229552f811941635a4",
+    "name": "kony.ui.RichText",
+    "parent": "flxAddressContainer",
+    "pf": "userwidgetmodel",
+    "responsiveData": {
+        "b1": {},
+        "b2": {
+            "text": "Address <label style=\"color:#FF0000\">*</label>\n"
+        },
+        "b3": {}
+    },
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "wType": "RichText",
+    "widgetalignment": 5
+}

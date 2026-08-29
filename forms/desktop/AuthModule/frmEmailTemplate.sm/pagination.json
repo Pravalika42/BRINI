@@ -1,0 +1,206 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizUserWidget",
+    "DNDConfig": null,
+    "_children_": [],
+    "_height_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 1,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_percent_": true,
+    "_skin_": "s89853aafd734b5ebabd17a7d5b2844c",
+    "_top_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "areflexpropsreferenced": false,
+    "autogrowmode": 0,
+    "canUpdateUI": true,
+    "centery": {
+        "type": "number",
+        "value": ""
+    },
+    "clipbounds": false,
+    "containerweight": 0,
+    "dataDiffs": {
+        "flxPaginationContent": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "cec0dd55895c47cf804e9dfe06159596",
+                "srcKUID": "e35f15f00e67471e90f70f9c40e5beb4",
+                "wType": "FlexContainer"
+            },
+            "centerY": {
+                "Default": {
+                    "type": "number",
+                    "value": ""
+                }
+            },
+            "responsiveData": {
+                "b1": {
+                    "centerY": {
+                        "type": "string",
+                        "value": "50%"
+                    }
+                },
+                "b2": {},
+                "b3": {}
+            }
+        },
+        "imgFirstPage": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "ae40b74fc0ce4101a51e7047a3dd6869",
+                "srcKUID": "ddb61c8949bf4c0d8d2fb4f2461fe354",
+                "wType": "Image"
+            },
+            "src": "firstpagebri_1.png"
+        },
+        "imgLastPage": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "b6cdc1e7b2804cc9b7c0158d024b4d1b",
+                "srcKUID": "g97e0026144a4173b6c7dbf09e330b96",
+                "wType": "Image"
+            },
+            "src": "lastpagebri_1.png"
+        },
+        "imgNextPage": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "j7761423674c442386b4f0ea97d93a85",
+                "srcKUID": "ff2e681a99fb4838b66950462140c2d4",
+                "wType": "Image"
+            },
+            "src": "nextpagebri_1.png"
+        },
+        "imgPreviousPage": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "b97c433f17764b8a99585eb9d119b370",
+                "srcKUID": "ae738cf66efc42cea4457c134d6a49f8",
+                "wType": "Image"
+            },
+            "src": "previouspage_1.png"
+        },
+        "lblPage1": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "j34a65e62e3545aeb2fc1dd9d829d2bc",
+                "srcKUID": "a963508742c44fa3b4165b09fb984bd9",
+                "wType": "Label"
+            }
+        },
+        "lblPage2": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "c641f7b4c6414e4289fcfec477ea6777",
+                "srcKUID": "j4d8592327c2478189536fef0f0de462",
+                "wType": "Label"
+            }
+        },
+        "lblPage3": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "c5b6de716a174dff9f367749349f5a6a",
+                "srcKUID": "ha5550dabc644de6b2dbffa98838160e",
+                "wType": "Label"
+            }
+        },
+        "lblPage4": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "d236b07d5e73421f9c7fa41e275dc458",
+                "srcKUID": "j7a835df1ebc43f69eb6b2f559f79f07",
+                "wType": "Label"
+            }
+        },
+        "lblPage5": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "db0084268f2f42f2b41c8806b0d16362",
+                "srcKUID": "bba16c3729b84e5dafcb4b77a7ebfdc7",
+                "wType": "Label"
+            }
+        },
+        "lblPage6": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "bd8c5068d92743baadac6ecc5e1ecd87",
+                "srcKUID": "c06ea8bf7d1c458495876f75cd04a983",
+                "wType": "Label"
+            }
+        },
+        "lblPage7": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "d5137ebd86fc441c9fd03c9dec11c051",
+                "srcKUID": "fb5b79f0bd9f4127a22e64fe9c2916cd",
+                "wType": "Label"
+            }
+        },
+        "pagination": {
+            "__events__": {},
+            "__info__": {
+                "isRoot": true,
+                "kuid": "f67091622efa4b1a83a5ca4f93999dec",
+                "srcKUID": "c8c0e19bf71b4787bae239e1b8169c00",
+                "wType": "FlexContainer"
+            },
+            "centerY": {
+                "Default": {
+                    "type": "number",
+                    "value": ""
+                }
+            },
+            "responsiveData": {
+                "b1": {
+                    "centerY": {
+                        "type": "string",
+                        "value": "50%"
+                    }
+                }
+            }
+        }
+    },
+    "enablescrolling": true,
+    "id": "pagination",
+    "info": null,
+    "iscustomlayout": false,
+    "isdatareferenced": false,
+    "isvisible": true,
+    "kuid": "f67091622efa4b1a83a5ca4f93999dec",
+    "layouttype": 2,
+    "masterType": 0,
+    "name": "kony.ui.UserWidgetInstance",
+    "parent": "flxPagination",
+    "pf": "frmEmailTemplate",
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "retainflowhorizontalalignment": false,
+    "snapgridsize": 10,
+    "snaptogrid": true,
+    "sourceUserWidget": "c8c0e19bf71b4787bae239e1b8169c00",
+    "wType": "UserWidgetInstance",
+    "zindex": 1
+}

@@ -1,0 +1,28 @@
+{
+    "AS_Form_ee01f75dec75420b8547469edfaed01c": {
+        "id": "AS_Form_ee01f75dec75420b8547469edfaed01c",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "frmEmailTemplate",
+            "type": "forms",
+            "platform": "",
+            "KUID": "cfa2ac3489d747988c5f66f57f4cd027"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__cd09e87cae9846348bf3e1f7533f3a36",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "init",
+            "display": "init",
+            "inputparams": [],
+            "parentId": null,
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

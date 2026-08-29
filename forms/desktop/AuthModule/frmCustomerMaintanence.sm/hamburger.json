@@ -1,0 +1,221 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizUserWidget",
+    "DNDConfig": null,
+    "_children_": [],
+    "_height_": {
+        "type": "string",
+        "value": "600dp"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 1,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_percent_": true,
+    "_skin_": "s89853aafd734b5ebabd17a7d5b2844c",
+    "_top_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "android": {},
+    "androidwearos": {},
+    "areflexpropsreferenced": false,
+    "autogrowmode": 0,
+    "canUpdateUI": true,
+    "clipbounds": false,
+    "containerweight": 0,
+    "dataDiffs": {
+        "flxHamburger": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "def9d1d4d5e1475b874f4d5207892476",
+                "srcKUID": "cbc5fa5bcb1f40d68bfcf7f4c9f5f412",
+                "wType": "FlexContainer"
+            },
+            "autogrowMode": {
+                "Default": 0
+            },
+            "height": {
+                "Default": {
+                    "type": "string",
+                    "value": "600dp"
+                }
+            },
+            "responsiveData": {}
+        },
+        "flxMainContainer": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "b4af501b7f394f569ded84c2caf892b5",
+                "srcKUID": "b17b61d01cb0431391c76644dba8816d",
+                "wType": "FlexContainer"
+            },
+            "autogrowMode": {
+                "Default": 0
+            },
+            "height": {
+                "Default": {
+                    "type": "string",
+                    "value": "639dp"
+                }
+            },
+            "responsiveData": {}
+        },
+        "flxMenuItem": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "fc1ebf65bf054c63a27356b4a603bd8d",
+                "srcKUID": "b7536bd8f49e4d55a65aec53c91ed8a7",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxMenuItemCollapse": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "a75cd234c082443e9a1a39534dba9734",
+                "srcKUID": "bb54bbc156c4451a83feddbd313cdd62",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxSubMenu": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "be29591d35ce467a855d78f493267a9e",
+                "srcKUID": "c2d00d066fd94753aa065f7569c167f6",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxSubMenuItem": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "a518a624180d46c289f2871bcdd91e7e",
+                "srcKUID": "bc17d914ee7f4a188a71ee9680ecc699",
+                "wType": "FlexContainer"
+            }
+        },
+        "hamburger": {
+            "__events__": {},
+            "__info__": {
+                "isRoot": true,
+                "kuid": "f0aa115d8a7d474d9c0a2f53a23e0c94",
+                "srcKUID": "h83073e6980c4348b1661e2b79bfd6f0",
+                "wType": "FlexContainer"
+            },
+            "autogrowMode": {
+                "Default": 0
+            },
+            "height": {
+                "Default": {
+                    "type": "string",
+                    "value": "600dp"
+                }
+            },
+            "responsiveData": {}
+        },
+        "imgCollapseMenuItem": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "j2ff0afa20344ab39b25073ef62565c0",
+                "srcKUID": "i4604f64d39042c9a9c6194771fec7f0",
+                "wType": "Image"
+            },
+            "src": "downarrow.png"
+        },
+        "lblMenuItemIcon": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "df7b4cf2fadd4537b06f04779ae715e7",
+                "srcKUID": "dc7ccc2bf400415ab7cf6b31fec4e972",
+                "wType": "Image"
+            },
+            "src": "imagedrag.png"
+        },
+        "lblMenuItemTitle": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "bbbf7f05a56c4b18b24f0e612ee6d160",
+                "srcKUID": "fd406873b9724528875ed1c53b7d7f27",
+                "wType": "Label"
+            }
+        },
+        "lblMyAccounts": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "d48cb1fd1f614610990bdf129daa49e5",
+                "srcKUID": "j992a86e7f5f4c5493828750434b481a",
+                "wType": "Label"
+            },
+            "left": {
+                "Default": {
+                    "type": "string",
+                    "value": "0dp"
+                }
+            },
+            "top": {
+                "Default": {
+                    "type": "string",
+                    "value": "12dp"
+                }
+            }
+        }
+    },
+    "desktopweb": {},
+    "enablescrolling": true,
+    "id": "hamburger",
+    "info": null,
+    "ipad": {},
+    "iphone": {},
+    "iscustomlayout": false,
+    "isdatareferenced": false,
+    "isvisible": true,
+    "kiosk": {},
+    "kuid": "f0aa115d8a7d474d9c0a2f53a23e0c94",
+    "layouttype": 2,
+    "masterType": 0,
+    "name": "kony.ui.UserWidgetInstance",
+    "parent": "flxLeft",
+    "pf": "frmCustomerMaintanence",
+    "responsiveData": {},
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "retainflowhorizontalalignment": false,
+    "snapgridsize": 10,
+    "snaptogrid": true,
+    "sourceUserWidget": "h83073e6980c4348b1661e2b79bfd6f0",
+    "spa": {},
+    "spaan": {},
+    "spaandroidtablet": {},
+    "spabb": {},
+    "spaip": {},
+    "spaipad": {},
+    "spamobile": {},
+    "spatablet": {},
+    "spawindowstablet": {},
+    "spawinphone8": {},
+    "tabrcandroid": {},
+    "vizProps": {
+        "hidewidgethierarchy": false
+    },
+    "wType": "UserWidgetInstance",
+    "windows10": {},
+    "windows8": {},
+    "winphone10": {},
+    "winphone8": {},
+    "zindex": 1
+}

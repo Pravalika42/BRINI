@@ -1,0 +1,205 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizUserWidget",
+    "DNDConfig": null,
+    "_children_": [],
+    "_height_": {
+        "type": "ref",
+        "value": "preferred"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 1,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_percent_": true,
+    "_skin_": "s89853aafd734b5ebabd17a7d5b2844c",
+    "_top_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "areflexpropsreferenced": false,
+    "autogrowmode": 1,
+    "canUpdateUI": true,
+    "clipbounds": false,
+    "containerweight": 0,
+    "dataDiffs": {
+        "flxDelete": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "a686a70c87f14bd0b4ba38803b2b1f24",
+                "srcKUID": "d8712bf2b9ef400b884fcf8c878a7d16",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxDuplicate": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "hbde4a2a5eac4886abe996870e845f2a",
+                "srcKUID": "jb61e62a36544394808160ed4ad0d9a0",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxEdit": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "ac4f672ae2304c00b151ef19cd1251a2",
+                "srcKUID": "f168a839f4314df48e471a8c05577241",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxPopup": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "fa8235570ab0485699009f8f7fc727b2",
+                "srcKUID": "h0662552ae604aa88331c4b91d8f8fbf",
+                "wType": "FlexContainer"
+            },
+            "centerX": {
+                "Default": {
+                    "type": "string",
+                    "value": "50%"
+                }
+            },
+            "left": {
+                "Default": {
+                    "type": "string",
+                    "value": "0%"
+                }
+            },
+            "responsiveData": {},
+            "top": {
+                "Default": {
+                    "type": "string",
+                    "value": "0dp"
+                }
+            },
+            "width": {
+                "Default": {
+                    "type": "string",
+                    "value": "100%"
+                }
+            }
+        },
+        "flxPreview": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "e5ef2946064e4b5193c23c34fcf9de30",
+                "srcKUID": "dab2cee30ffd4beab6657e2246fccdb8",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxSendtestmail": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "e57342c5ebf74c6f91ae0aa0df641cde",
+                "srcKUID": "b9adf78623ef4326bbc7520ad9c093e1",
+                "wType": "FlexContainer"
+            }
+        },
+        "lblDelete": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "i9e366c11ccc4d01b5d3e006b9c7a0fe",
+                "srcKUID": "i063989cbb074414b80d1d44daa96227",
+                "wType": "Label"
+            },
+            "i18n_text": "i18n.BRI.Delete Template",
+            "responsiveData": {}
+        },
+        "lblDuplicate": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "h481263a88ab41d28b8c4ec55c2924d6",
+                "srcKUID": "e2babb98f5de4beeac1bea74deeccc8c",
+                "wType": "Label"
+            },
+            "i18n_text": "i18n.BRI.Duplicate Template",
+            "responsiveData": {}
+        },
+        "lblEdit": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "cd30e91ea4ce462986c7ab36a28286d0",
+                "srcKUID": "e4bf0c4b2f7c429595ad80479d9ea6f1",
+                "wType": "Label"
+            },
+            "i18n_text": "i18n.BRI.Edit Template",
+            "responsiveData": {}
+        },
+        "lblPreview": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "de8d328d776248cf8ea89bf6ffd30bbd",
+                "srcKUID": "h8b875d0eb9f4364b3fcde1dc430feeb",
+                "wType": "Label"
+            },
+            "i18n_text": "i18n.BRI.Preview Template",
+            "responsiveData": {}
+        },
+        "lblSendTestmail": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "f28ba876af234b5585268e8abba2be96",
+                "srcKUID": "eec0d280da314ed2904c6ef72da732be",
+                "wType": "Label"
+            },
+            "i18n_text": "i18n.BRI.Send Test Mail",
+            "responsiveData": {}
+        },
+        "popup": {
+            "__events__": {},
+            "__info__": {
+                "isRoot": true,
+                "kuid": "b9a26c00aeb346f8aa5daef4df356966",
+                "srcKUID": "c2c7381c77f34db48073fe3aae5002e2",
+                "wType": "FlexContainer"
+            },
+            "autogrowMode": {
+                "Default": 1
+            },
+            "height": {
+                "Default": {
+                    "type": "ref",
+                    "value": "preferred"
+                }
+            },
+            "responsiveData": {}
+        }
+    },
+    "enablescrolling": true,
+    "id": "popup",
+    "info": null,
+    "iscustomlayout": false,
+    "isdatareferenced": false,
+    "isvisible": true,
+    "kuid": "b9a26c00aeb346f8aa5daef4df356966",
+    "layouttype": 2,
+    "masterType": 0,
+    "name": "kony.ui.UserWidgetInstance",
+    "parent": "flxPopup",
+    "pf": "frmEmailTemplate",
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "retainflowhorizontalalignment": false,
+    "snapgridsize": 10,
+    "snaptogrid": true,
+    "sourceUserWidget": "c2c7381c77f34db48073fe3aae5002e2",
+    "wType": "UserWidgetInstance",
+    "zindex": 99
+}

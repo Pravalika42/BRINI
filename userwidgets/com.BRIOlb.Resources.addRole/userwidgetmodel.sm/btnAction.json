@@ -1,0 +1,84 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizButton",
+    "DNDConfig": null,
+    "_bottom_": {
+        "type": "string",
+        "value": "6dp"
+    },
+    "_height_": {
+        "type": "string",
+        "value": "48dp"
+    },
+    "_i18n_text_": "i18n.BRI.save",
+    "_left_": {
+        "type": "string",
+        "value": "25dp"
+    },
+    "_margin_": [
+        6,
+        6,
+        6,
+        6
+    ],
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_skin_": "s61eb54fecab499bbb0b457b550ea7ef",
+    "_text_": "Save",
+    "_top_": {
+        "type": "string",
+        "value": "32dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "91.30%"
+    },
+    "canUpdateUI": true,
+    "centerx": {
+        "type": "string",
+        "value": "50%"
+    },
+    "containerweight": 100,
+    "contentalignment": 5,
+    "disabledSkins": {
+        "focusSkin": "saa40bfed60048b383c898d6d5b83fdf"
+    },
+    "displaytext": true,
+    "focusskin": null,
+    "id": "btnAction",
+    "info": null,
+    "iscustomlayout": false,
+    "isvisible": true,
+    "kuid": "u828a0b06c0e4edea47ed09fde88dbef",
+    "name": "kony.ui.Button",
+    "parent": "flxBottom",
+    "pf": "userwidgetmodel",
+    "responsiveData": {
+        "b1": {
+            "left": {
+                "type": "string",
+                "value": ""
+            }
+        },
+        "b2": {
+            "i18n_text": null,
+            "left": {
+                "type": "string",
+                "value": "25dp"
+            }
+        },
+        "b3": {
+            "left": {
+                "type": "string",
+                "value": "20dp"
+            }
+        }
+    },
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "texti18n": "i18n.BRI.save",
+    "wType": "Button"
+}

@@ -1,0 +1,132 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizDateField",
+    "DNDConfig": null,
+    "Image": "whiteplusicon.png",
+    "__id": "uwudd6c17ee3ed4eb8a4cfb0e3d92c268f_clnDate",
+    "__input": "clnDate",
+    "_blur_": {
+        "enabled": false,
+        "value": 0
+    },
+    "_data_": null,
+    "_date_": [
+        null,
+        null,
+        null
+    ],
+    "_height_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "-1dp"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_padding_": [
+        4,
+        0,
+        4,
+        0
+    ],
+    "_placeholder_": "Choose Start Date",
+    "_render_": true,
+    "_skin_": "s8edacd00ae147b48db0d1e603c1c584",
+    "_top_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "advview": "default",
+    "calendaricon": "whiteplusicon.png",
+    "canUpdateUI": true,
+    "containerweight": 100,
+    "contentalignment": 4,
+    "datecomponents": [
+        null,
+        null,
+        null
+    ],
+    "dateeditable": true,
+    "dateformat": "dd/MM/yyyy",
+    "datesGroup": [],
+    "datesState": 0,
+    "day": null,
+    "daytextalignmentincell": 5,
+    "desktopweb": {
+        "calendarIcon": "whiteplusicon.png",
+        "render": true
+    },
+    "displayedMonths": [
+        2,
+        2024
+    ],
+    "entereddate": [
+        null,
+        null,
+        null
+    ],
+    "format": "dd/MM/yyyy",
+    "formatteddate": "",
+    "gridCellSelectedSkin": "s23c22b0035242ae9ceb9427076823ec",
+    "gridSkin": "sdcd29c3c6c4435d88bf83580b5839fa",
+    "hidedaysheader": false,
+    "hidemonthsheader": false,
+    "hour": 0,
+    "id": "clnDate",
+    "info": null,
+    "iscustomlayout": false,
+    "isvisible": true,
+    "kuid": "u0a620ada34b49de9a9a82e3acbc7d48",
+    "luadate": [
+        null,
+        null,
+        null
+    ],
+    "minutes": 0,
+    "month": null,
+    "monthsinrow": 3,
+    "name": "kony.ui.Calendar",
+    "navigatorAlert": "Invalid Selection",
+    "noofmonths": 1,
+    "pagedate": "/2023",
+    "parent": "flxCalendar",
+    "pf": "userwidgetmodel",
+    "popupHeight": "auto",
+    "popupWidth": "auto",
+    "responsiveData": {
+        "b3": {}
+    },
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "seconds": 0,
+    "selectdate": "//2023",
+    "startDay": 0,
+    "viewconfig": {
+        "gridConfig": {
+            "leftNavigationImage": "vector.png",
+            "rightNavigationImage": "vector1.png"
+        }
+    },
+    "viewtype": "default",
+    "wType": "Calendar",
+    "widgetalignment": 5,
+    "widths": [
+        "14.2857%;",
+        "14.2857%;",
+        "14.2857%;",
+        "14.2857%;",
+        "14.2857%;",
+        "14.2857%;",
+        "14.2857%;"
+    ],
+    "year": null
+}

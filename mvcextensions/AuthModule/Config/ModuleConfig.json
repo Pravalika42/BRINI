@@ -1,0 +1,70 @@
+{
+    "Forms": {
+        "desktop": {
+            "frmCreateTemplate": {
+                "Controller": "AuthModule/frmCreateTemplateController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "AuthModule/frmCreateTemplate",
+                "friendlyName": "frmCreateTemplate"
+            },
+            "frmCustomerMaintanence": {
+                "Controller": "AuthModule/frmCustomerMaintanenceController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "AuthModule/frmCustomerMaintanence",
+                "friendlyName": "frmCustomerMaintanence"
+            },
+            "frmDashboard": {
+                "Controller": "AuthModule/frmDashboardController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "AuthModule/frmDashboard",
+                "friendlyName": "frmDashboard"
+            },
+            "frmEmailTemplate": {
+                "Controller": "AuthModule/frmEmailTemplateController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "AuthModule/frmEmailTemplate",
+                "friendlyName": "frmEmailTemplate"
+            },
+            "frmInboxMessages": {
+                "Controller": "AuthModule/frmInboxMessagesController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "AuthModule/frmInboxMessages",
+                "friendlyName": "frmInboxMessages"
+            },
+            "frmLogin": {
+                "Controller": "AuthModule/frmLoginController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "AuthModule/frmLogin",
+                "friendlyName": "frmLogin"
+            },
+            "frmMessages": {
+                "Controller": "AuthModule/frmMessagesController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "AuthModule/frmMessages",
+                "friendlyName": "frmMessages"
+            },
+            "frmOutboxMessage": {
+                "Controller": "AuthModule/frmOutboxMessageController",
+                "ControllerExtensions": [],
+                "FormController": "kony.mvc.MDAFormController",
+                "FormName": "AuthModule/frmOutboxMessage",
+                "friendlyName": "frmOutboxMessage"
+            }
+        }
+    },
+    "ModuleName": "AuthModule",
+    "ModuleType": "UIModule",
+    "PresentationControllerConfig": {
+        "Default": {
+            "PresentationControllerClass": "AuthModule/PresentationControllers/PresentationController",
+            "PresentationExtensions": []
+        }
+    }
+}

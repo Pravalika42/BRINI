@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Create Template</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: #ddeffc;
+        }
+        #container {
+            padding: 40px;
+        }
+        #header {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+        #header img {
+            width: 200px;
+            border: 0;
+        }
+        #userContentBox {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            min-height: 200px;
+        }
+        #footer {
+            font-size: 14px;
+            color: #1078ca;
+            text-align: center;
+            margin-top: 30px;
+        }
+    </style>
+    <script>
+        // Function to inject HTML content into editor
+     function setEditorContent(html) {
+    var editorDiv = document.getElementById('userContentBox');
+    if (editorDiv) {
+        editorDiv.innerHTML = html;
+    }
+}
+
+// 🔹 Set logo and footer dynamically
+function setClientProperties(logoUrl, footerText) {
+
+    var logo = document.getElementById("logoImage");
+    var footer = document.getElementById("footer");
+
+    if (logo && logoUrl) {
+
+        var img = new Image();
+
+        img.onload = function () {
+            logo.src = logoUrl;
+        };
+
+        img.src = logoUrl;
+    }
+
+    if (footer && footerText) {
+        footer.innerHTML = footerText;
+    }
+}
+
+function sendContentToParent() {
+    var editorDiv = document.getElementById("userContentBox");
+    if (!editorDiv) return;
+
+    var html = editorDiv.innerHTML;
+
+    window.parent.postMessage(html, "*");
+}
+
+// focus + event binding
+window.onload = function() {
+    var editorDiv = document.getElementById('userContentBox');
+
+    if (editorDiv) {
+
+        editorDiv.addEventListener("input", function() {
+            sendContentToParent();
+        });
+
+    }
+};
+
+    </script>
+</head>
+<body>
+    <div id="container">
+        <!-- HEADER -->
+        <div id="header">
+    <img id="logoImage"
+         src="https://bri.co.id/o/bri-corporate-theme/images/bri-logo.png"
+         alt="Bank Logo">
+</div>
+
+        <!-- WHITE CONTENT BOX (editable) -->
+        <div id="userContentBox" contenteditable="true">
+            <!-- Default content can go here or be injected dynamically -->
+        </div>
+
+        <!-- FOOTER -->
+        <div id="footer">
+</div>
+    </div>
+</body>
+</html>

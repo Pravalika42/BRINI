@@ -1,0 +1,103 @@
+{
+    "DNDConfig": null,
+    "_bottom_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_height_": {
+        "type": "ref",
+        "value": "preferred"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 6,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_percent_": true,
+    "_skin_": "sa244f3e7cf64429bdb0b44ed84e25fc",
+    "_top_": {
+        "type": "string",
+        "value": "104px"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "allboxes": [],
+    "allowhorizontalbounce": false,
+    "allowverticalbounce": true,
+    "bounces": true,
+    "canUpdateUI": true,
+    "children": [
+        "flxInarContainer",
+        "flxReplyMessageContainer"
+    ],
+    "clipbounds": false,
+    "containerweight": 100,
+    "decelerat": false,
+    "dragg": false,
+    "enablescrolling": true,
+    "horizontalscrollindicator": true,
+    "id": "flxScrollBodyContainer",
+    "info": null,
+    "iscustomlayout": false,
+    "isvisible": true,
+    "kuid": "a150b21af4444545ace278d0dbee49c5",
+    "layouttype": 2,
+    "name": "kony.ui.FlexScrollContainer",
+    "pagingenabled": false,
+    "parent": "flxInearBodyContainer",
+    "pf": "frmOutboxMessage",
+    "responsiveData": {
+        "b1": {
+            "top": {
+                "type": "string",
+                "value": "102px"
+            }
+        },
+        "b3": {
+            "bottom": {
+                "type": "string",
+                "value": "32dp"
+            },
+            "top": {
+                "type": "string",
+                "value": "32dp"
+            }
+        },
+        "b4": {
+            "top": {
+                "type": "string",
+                "value": "102px"
+            }
+        },
+        "b5": {
+            "top": {
+                "type": "string",
+                "value": "102px"
+            }
+        }
+    },
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "retainflowhorizontalalignment": false,
+    "scrolldirection": 2,
+    "snapgridsize": 10,
+    "snaptogrid": true,
+    "track": false,
+    "verticalscrollindicator": true,
+    "wType": "FlexScrollContainer",
+    "widgetalignment": 1
+}

@@ -1,0 +1,28 @@
+{
+    "AS_Form_if8fcd58d0b3465bbaac5fdf43b8737b": {
+        "id": "AS_Form_if8fcd58d0b3465bbaac5fdf43b8737b",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "frmDashboard",
+            "type": "forms",
+            "platform": null,
+            "KUID": "gbfb94f7f64e4435b65ee5569c59fde2"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__b87adf1d84a74cc59867189cf2b05b57",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "formPreShow",
+            "display": "formPreShow",
+            "inputparams": [],
+            "parentId": null,
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

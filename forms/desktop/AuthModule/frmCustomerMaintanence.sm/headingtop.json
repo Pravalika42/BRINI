@@ -1,0 +1,229 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizUserWidget",
+    "DNDConfig": null,
+    "_children_": [],
+    "_height_": {
+        "type": "ref",
+        "value": "preferred"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 1,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_percent_": true,
+    "_skin_": "s89853aafd734b5ebabd17a7d5b2844c",
+    "_top_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "areflexpropsreferenced": false,
+    "autogrowmode": 1,
+    "canUpdateUI": true,
+    "centerx": {
+        "type": "string",
+        "value": "50%"
+    },
+    "clipbounds": false,
+    "containerweight": 0,
+    "dataDiffs": {
+        "flxLeftContainer": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "g31588e43ff84a0eaef23ec88802441c",
+                "srcKUID": "f9d66d54d33e491f843877286735cbb3",
+                "wType": "FlexContainer"
+            },
+            "centerX": {
+                "Default": {
+                    "type": "string",
+                    "value": ""
+                }
+            },
+            "left": {
+                "Default": {
+                    "type": "string",
+                    "value": "0dp"
+                }
+            },
+            "responsiveData": {}
+        },
+        "flxLine": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "ha56ebd1f266493b888f3e2c3df9cd78",
+                "srcKUID": "b7103cddfa50465ea02a28855910cd68",
+                "wType": "FlexContainer"
+            },
+            "centerX": {
+                "Default": {
+                    "type": "string",
+                    "value": ""
+                }
+            },
+            "left": {
+                "Default": {
+                    "type": "string",
+                    "value": "0%"
+                }
+            },
+            "responsiveData": {}
+        },
+        "flxSetRol": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "c76ca0665bbe41adb0116804c4638032",
+                "srcKUID": "f6cb7e4ee2774f2f8f1be7dfa8ef417b",
+                "wType": "FlexContainer"
+            },
+            "isVisible": false,
+            "responsiveData": {}
+        },
+        "flxTopContainer": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "g3e3cb8b07b24d698d7c5ee415fc2102",
+                "srcKUID": "i3662b52186944c2bc336d9231346e12",
+                "wType": "FlexContainer"
+            },
+            "centerX": {
+                "Default": {
+                    "type": "string",
+                    "value": ""
+                }
+            },
+            "left": {
+                "Default": {
+                    "type": "string",
+                    "value": "0dp"
+                }
+            },
+            "responsiveData": {},
+            "width": {
+                "Default": {
+                    "type": "string",
+                    "value": "99%"
+                }
+            }
+        },
+        "headingtop": {
+            "__events__": {},
+            "__info__": {
+                "isRoot": true,
+                "kuid": "dd8017e2ec684798b829c3e0560b2b07",
+                "srcKUID": "a6c63e1a9122416d92d2068b68c37bf5",
+                "wType": "FlexContainer"
+            },
+            "autogrowMode": {
+                "Default": 1
+            },
+            "centerX": {
+                "Default": {
+                    "type": "string",
+                    "value": "50%"
+                }
+            },
+            "height": {
+                "Default": {
+                    "type": "ref",
+                    "value": "preferred"
+                }
+            },
+            "left": {
+                "Default": {
+                    "type": "string",
+                    "value": "0dp"
+                }
+            },
+            "responsiveData": {},
+            "width": {
+                "Default": {
+                    "type": "string",
+                    "value": "100%"
+                }
+            }
+        },
+        "imgAdd": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "g96c4d5739b4442d8b1e5e426d48e0cd",
+                "srcKUID": "ee159e45930b4a55841de34b4dbf3621",
+                "wType": "Image"
+            }
+        },
+        "lblEdit": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "e17e63c5c72e4df699ecdb70661e5100",
+                "srcKUID": "e6f33f617638430199e164c9b56cc5b3",
+                "wType": "Label"
+            }
+        },
+        "lblUsersList": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "e8efd770c0f740fa8dbc1a75741b2602",
+                "srcKUID": "aad0e88e88cb4e5e8b4ddd149edb0f57",
+                "wType": "Label"
+            },
+            "i18n_text": "i18n.BRI.CustomerMaintanence",
+            "left": {
+                "Default": {
+                    "type": "string",
+                    "value": "12dp"
+                }
+            },
+            "responsiveData": {
+                "b2": {
+                    "left": {
+                        "type": "string",
+                        "value": "8dp"
+                    }
+                },
+                "b3": {
+                    "left": {
+                        "type": "string",
+                        "value": "6dp"
+                    }
+                }
+            },
+            "text": "Customer Maintanence"
+        }
+    },
+    "enablescrolling": true,
+    "id": "headingtop",
+    "info": null,
+    "iscustomlayout": false,
+    "isdatareferenced": false,
+    "isvisible": true,
+    "kuid": "dd8017e2ec684798b829c3e0560b2b07",
+    "layouttype": 2,
+    "masterType": 0,
+    "name": "kony.ui.UserWidgetInstance",
+    "parent": "flxCustomer",
+    "pf": "frmCustomerMaintanence",
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "retainflowhorizontalalignment": false,
+    "snapgridsize": 10,
+    "snaptogrid": true,
+    "sourceUserWidget": "a6c63e1a9122416d92d2068b68c37bf5",
+    "wType": "UserWidgetInstance",
+    "zindex": 1
+}

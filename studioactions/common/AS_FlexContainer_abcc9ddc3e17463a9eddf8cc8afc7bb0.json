@@ -1,0 +1,25 @@
+{
+    "AS_FlexContainer_abcc9ddc3e17463a9eddf8cc8afc7bb0": {
+        "id": "AS_FlexContainer_abcc9ddc3e17463a9eddf8cc8afc7bb0",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "type": "userwidgets",
+            "KUID": "ue987c8b970e4562bb231ac29a90310e"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__fa98ececcefa4f268cf4bb6534e7ce0b",
+            "type": "INVOKE_FUNCTION",
+            "display": "<>",
+            "inputparams": [],
+            "parentId": null,
+            "callbackType": null,
+            "disabled": null,
+            "source": "module"
+        }]
+    }
+}

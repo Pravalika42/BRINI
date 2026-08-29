@@ -1,0 +1,64 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizButton",
+    "DNDConfig": null,
+    "_height_": {
+        "type": "ref",
+        "value": "preferred"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "2dp"
+    },
+    "_margin_": [
+        6,
+        6,
+        6,
+        6
+    ],
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_skin_": "sa1d2d52d1af4092b54153e3d2d8d9af",
+    "_text_": "Undo",
+    "_top_": {
+        "type": "string",
+        "value": "0"
+    },
+    "_width_": {
+        "type": "ref",
+        "value": "preferred"
+    },
+    "canUpdateUI": true,
+    "containerweight": 100,
+    "contentalignment": 5,
+    "disabledSkins": {
+        "focusSkin": "s9bf0f5994c74de9b0ccd7f4acbf70b6"
+    },
+    "displaytext": true,
+    "id": "btnUndo",
+    "info": null,
+    "iscustomlayout": false,
+    "isvisible": false,
+    "kuid": "j2d509da30a9414fae330889b7f9d8de",
+    "name": "kony.ui.Button",
+    "parent": "flxLeftContent",
+    "pf": "frmInboxMessages",
+    "responsiveData": {
+        "b3": {
+            "left": {
+                "type": "string",
+                "value": "0dp"
+            },
+            "top": {
+                "type": "string",
+                "value": "0dp"
+            }
+        }
+    },
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "wType": "Button"
+}

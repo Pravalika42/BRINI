@@ -1,0 +1,51 @@
+{
+    "CreateMessage_secureMessage": {
+        "servicename": "CreateMessage",
+        "serviceid": "03470f99-9552-44c2-b50f-13b3713c4942",
+        "type": "objectsvcs",
+        "objectname": "secureMessage",
+        "objectid": "2370"
+    },
+    "CustomerDetailsObjService_GetCustomerDetails": {
+        "servicename": "CustomerDetailsObjService",
+        "serviceid": "913bec13-b266-47a3-bedc-4c2a0fce2437",
+        "type": "objectsvcs",
+        "objectname": "GetCustomerDetails",
+        "objectid": "1641"
+    },
+    "CustomerDetailsObjService_UpdateCustomerDetails": {
+        "servicename": "CustomerDetailsObjService",
+        "serviceid": "913bec13-b266-47a3-bedc-4c2a0fce2437",
+        "type": "objectsvcs",
+        "objectname": "UpdateCustomerDetails",
+        "objectid": "1784"
+    },
+    "CustomerRoleServices_CustomerRole": {
+        "servicename": "CustomerRoleServices",
+        "serviceid": "d83790a4-2b14-4f76-8811-72af41cd09dd",
+        "type": "objectsvcs",
+        "objectname": "CustomerRole",
+        "objectid": "2432"
+    },
+    "EmailTemplateServices_EmailTemplate": {
+        "servicename": "EmailTemplateServices",
+        "serviceid": "f9c9d47a-e170-413a-b740-4154b2e3e7d1",
+        "type": "objectsvcs",
+        "objectname": "EmailTemplate",
+        "objectid": "8035"
+    },
+    "KeyCloakObjService_KeycloakUsers": {
+        "servicename": "KeyCloakObjService",
+        "serviceid": "28c85cdc-f789-4072-8def-020b64c62b7a",
+        "type": "objectsvcs",
+        "objectname": "KeycloakUsers",
+        "objectid": "5871"
+    },
+    "Messages_MessageCategory": {
+        "servicename": "Messages",
+        "serviceid": "94bd8b7e-a8f3-4798-9763-f43bfa726d51",
+        "type": "objectsvcs",
+        "objectname": "MessageCategory",
+        "objectid": "6237"
+    }
+}

@@ -1,0 +1,230 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizUserWidget",
+    "DNDConfig": null,
+    "_children_": [],
+    "_height_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 1,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_percent_": true,
+    "_skin_": "sc7198f91e354558ac64a69676ffc739",
+    "_top_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "android": {},
+    "androidwearos": {},
+    "areflexpropsreferenced": false,
+    "autogrowmode": 0,
+    "canUpdateUI": true,
+    "centerx": {
+        "type": "string",
+        "value": "50%"
+    },
+    "centery": {
+        "type": "string",
+        "value": "50%"
+    },
+    "clipbounds": false,
+    "containerweight": 0,
+    "dataDiffs": {
+        "btnCancel": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "deb92b7d1b3b48f791a7528d9ba897a9",
+                "srcKUID": "u33fb300dbe344e1b8319bdf92874297",
+                "wType": "Button"
+            }
+        },
+        "btnOK": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "d27b99e87e07411fbcfe088095db31f8",
+                "srcKUID": "ud4289f5d4d842e08f9eb0512f729b3c",
+                "wType": "Button"
+            }
+        },
+        "btnYes": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "ce89b883dbd144e28585d7dd57412693",
+                "srcKUID": "ua20f4261d1b4497b4e57a27eaa928eb",
+                "wType": "Button"
+            }
+        },
+        "confirmationNewPopup": {
+            "__events__": {},
+            "__info__": {
+                "isRoot": true,
+                "kuid": "f82aa3a32b3e4e688965a1fa61423988",
+                "srcKUID": "u0d2fd8ac8fc444692e895099f0f2d1d",
+                "wType": "FlexContainer"
+            },
+            "centerX": {
+                "Default": {
+                    "type": "string",
+                    "value": "50%"
+                }
+            },
+            "centerY": {
+                "Default": {
+                    "type": "string",
+                    "value": "50%"
+                }
+            },
+            "isVisible": true,
+            "responsiveData": {}
+        },
+        "flxButtons": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "ad0727b78bf140a783f129281b1a0348",
+                "srcKUID": "u10fefb66561442e867b09958e5bf1e3",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxMainPopup": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "b4bb3ef452c242f68f3dc8891966ac9b",
+                "srcKUID": "u911e15287ea4750a59f361aeec813ab",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxOK": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "e00d6785085a462d94735a407e1f4532",
+                "srcKUID": "ub25b39e39574acc9912da2df98999fd",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxTitle": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "a5e09abe23dc4d7792d00cc406c258c2",
+                "srcKUID": "ua8f39d048294a828bad0489d87f76c7",
+                "wType": "FlexContainer"
+            }
+        },
+        "imgClose": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "d973ca8a823c4228bd1439eea37d08b0",
+                "srcKUID": "u87d660c3a6a4399bd4956816f590c6d",
+                "wType": "Image"
+            },
+            "src": "closeicon.png"
+        },
+        "lblDescription": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "c4c441a1be1844d59796fddeb3c62b04",
+                "srcKUID": "u9d5c136d7e94cf8bca79aadbbcab4be",
+                "wType": "Label"
+            }
+        },
+        "lblpopupTitle": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "c9705f3605414daabf5ec687234d666b",
+                "srcKUID": "u21eca28213c49889fd138595ab42449",
+                "wType": "Label"
+            }
+        },
+        "rTxPopupDescription": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "a0472810c94846dbaa83690f517a78c9",
+                "srcKUID": "u1aef554020d4e1fab6d0ff8cdf54bec",
+                "wType": "RichText"
+            },
+            "centerX": {
+                "Default": {
+                    "type": "string",
+                    "value": "50%"
+                }
+            },
+            "responsiveData": {
+                "b2": {
+                    "text": "Are you sure you want to <span style=\"color:red;\">delete</span> this template?",
+                    "width": null
+                },
+                "b3": {
+                    "width": null
+                }
+            },
+            "text": "<p style=\"margin:0;\">\n  Are you sure you want to <span style=\"color:#d32f2f; font-weight:600; display:inline;\">Delete</span> this template?\n</p>",
+            "width": {
+                "Default": {
+                    "type": "string",
+                    "value": "90%"
+                }
+            }
+        }
+    },
+    "desktopweb": {},
+    "enablescrolling": true,
+    "id": "confirmationPopup",
+    "info": null,
+    "ipad": {},
+    "iphone": {},
+    "iscustomlayout": false,
+    "isdatareferenced": false,
+    "isvisible": true,
+    "kiosk": {},
+    "kuid": "f82aa3a32b3e4e688965a1fa61423988",
+    "layouttype": 2,
+    "masterType": 0,
+    "name": "kony.ui.UserWidgetInstance",
+    "parent": "flxPopupContainer",
+    "pf": "frmEmailTemplate",
+    "responsiveData": {},
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "retainflowhorizontalalignment": false,
+    "snapgridsize": 10,
+    "snaptogrid": true,
+    "sourceUserWidget": "u0d2fd8ac8fc444692e895099f0f2d1d",
+    "spa": {},
+    "spaan": {},
+    "spaandroidtablet": {},
+    "spabb": {},
+    "spaip": {},
+    "spaipad": {},
+    "spamobile": {},
+    "spatablet": {},
+    "spawindowstablet": {},
+    "spawinphone8": {},
+    "tabrcandroid": {},
+    "vizProps": {
+        "hidewidgethierarchy": false
+    },
+    "wType": "UserWidgetInstance",
+    "windows10": {},
+    "windows8": {},
+    "winphone10": {},
+    "winphone8": {},
+    "zindex": 1
+}

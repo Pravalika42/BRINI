@@ -1,0 +1,988 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizUserWidget",
+    "DNDConfig": null,
+    "_children_": [],
+    "_height_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 1,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_percent_": true,
+    "_skin_": "sc7198f91e354558ac64a69676ffc739",
+    "_top_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "areflexpropsreferenced": false,
+    "autogrowmode": 0,
+    "canUpdateUI": true,
+    "clipbounds": false,
+    "containerweight": 0,
+    "dataDiffs": {
+        "CopysegAccount0b5f23ebe36fb4a": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "gf50c44a33bc42f0809f437625ba4a69",
+                "srcKUID": "u1b3a341a1204463878f6876570950ca",
+                "wType": "Segment"
+            }
+        },
+        "addRole": {
+            "__events__": {},
+            "__info__": {
+                "isRoot": true,
+                "kuid": "ia5254606275484198a49af4f9c7befa",
+                "srcKUID": "ua44e01e9b6d470ba4acc9e48d50d2ec",
+                "wType": "FlexContainer"
+            }
+        },
+        "btnAction": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "f4d95f44854448edbdf3d6569b1aa893",
+                "srcKUID": "u828a0b06c0e4edea47ed09fde88dbef",
+                "wType": "Button"
+            },
+            "i18n_text": "i18n.BRI.Update",
+            "responsiveData": {
+                "b2": {},
+                "b3": {},
+                "b4": {}
+            },
+            "text": "Update ",
+            "top": {
+                "Default": {
+                    "type": "string",
+                    "value": "36dp"
+                }
+            }
+        },
+        "flxAccount": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "f8e50bbe51af48668a283158dde24d6a",
+                "srcKUID": "ubeb310bb14c4a1482e6c6a32e0a7748",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxAccountContainer": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "b17b8e212be54230aa04194998b4a7c0",
+                "srcKUID": "u4eb6571280842e0817471342cd9fc1a",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxAccountContainerBox": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "f6326231713040ec8adde519177116a8",
+                "srcKUID": "u14c9353677e48d98739c672855ec338",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxAccountContainerDropDown": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "ida32438316e4818a226357e72bc6913",
+                "srcKUID": "ud36be844cdc4f219cdb622f45ff849b",
+                "wType": "FlexScrollContainer"
+            }
+        },
+        "flxAccountDropdown": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "aeeddaea4ba84562b7b25f6582d7e555",
+                "srcKUID": "u56ea32b1dc442278212c98034f0e812",
+                "wType": "FlexScrollContainer"
+            }
+        },
+        "flxAddressContainer": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "if30bcd38ee048bf969c6942676f2c15",
+                "srcKUID": "u52199f6dd48425c884e034492db6fde",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxAddressDetails": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "d9941d4246cd4168afe1b8eced42bc12",
+                "srcKUID": "u132d5d3742c43179dc83e3d52a2b903",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxAddressSections": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "ed64389bf6c14aedbe9a1c995c20dbd5",
+                "srcKUID": "ud3c603101ba4cc4aad0818821e26755",
+                "wType": "FlexContainer"
+            },
+            "isVisible": true,
+            "responsiveData": {
+                "b2": {}
+            }
+        },
+        "flxAddressline": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "dcd41aecfd744735903c00264309d58e",
+                "srcKUID": "uce7d727192e431faeb64a2002777f3c",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxAddressline2": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "h013d815b99b4bbbbf76a93358d840a7",
+                "srcKUID": "u9dbdbe7274c47a8ae55ba39789f19a4",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxBottom": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "gfb6d61e8328402b8846adda52e5b6b9",
+                "srcKUID": "u17f6717495b475b8edb677adade436e",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxCity": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "c4e4d0cb53d4453b955b837afab7e926",
+                "srcKUID": "uefcf8ddf9b84fab8e785cb59bb758ae",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxCountry": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "g1d199084c4a4d209daa560faec58687",
+                "srcKUID": "u66a5f477afc4d4d97ef47abccf3d418",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxCountryCode": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "cea2f2bee01a4daeaeb864ec7d5a71a9",
+                "srcKUID": "u345b2a6a89849709475a4a74bafafd7",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxCountryCodeContainer": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "h940e568eb9c416c867eb6d3e398c061",
+                "srcKUID": "u8f203a3cdf846bf8e1c66295a121274",
+                "wType": "FlexContainer"
+            },
+            "isVisible": false,
+            "responsiveData": {
+                "b3": {}
+            }
+        },
+        "flxCountryContainer": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "b19997e84c544b56b49a011659d7f185",
+                "srcKUID": "ue404d8a749c462ca8362016b8a8fb12",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxCountryPhoneNumber": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "cce48e5d169d4023bbaed7120c790e83",
+                "srcKUID": "u213a878351749e3967e4001d4506a69",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxDetailsContainer": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "bd72fe659ebb4a14a1b6a43f94e1627b",
+                "srcKUID": "u9497b7978d84bac98ef017072193e33",
+                "wType": "FlexScrollContainer"
+            },
+            "responsiveData": {},
+            "top": {
+                "Default": {
+                    "type": "string",
+                    "value": "78dp"
+                }
+            }
+        },
+        "flxDownloadFileType": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "bd5bd4570f914a9c9b47f570d8eabc46",
+                "srcKUID": "ub11d4b875b4406680386583108393a4",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxEmail": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "b3c0af0f99344198a6cfb5295e39f5e3",
+                "srcKUID": "u378d85385b24003858c778d8a13de9d",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxEmailDetails": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "h72d32f3106d4b58a0da0bcad2a822dd",
+                "srcKUID": "udb78d4b4de64f9ea263383ecbcf1110",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxEnterName": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "h21b265ab4ad4e01bc6fc3b057aacc55",
+                "srcKUID": "ud8bbff2844f4b08a36d89ae1c1325c2",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxEnterPhoneNumber": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "icabcdd281a84aa4a1191abb22d42b4a",
+                "srcKUID": "u74ab5ba3e52446b9d8fe8b021ebac1f",
+                "wType": "FlexContainer"
+            },
+            "left": {
+                "Default": {
+                    "type": "string",
+                    "value": "0dp"
+                }
+            },
+            "responsiveData": {
+                "b3": {}
+            },
+            "width": {
+                "Default": {
+                    "type": "string",
+                    "value": "100%"
+                }
+            }
+        },
+        "flxGroupAddress": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "abe5a3aedfeb4b79a7287806de071e86",
+                "srcKUID": "u23e29eef9fd456ca9516df06351fb7a",
+                "wType": "FlexContainer"
+            },
+            "isVisible": false,
+            "responsiveData": {
+                "b2": {}
+            }
+        },
+        "flxGroupCountrydetails": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "a465e2d4366244219a7f7d038230a0e4",
+                "srcKUID": "u0b4536f63474ed190c56691c9be8441",
+                "wType": "FlexContainer"
+            },
+            "isVisible": false,
+            "responsiveData": {
+                "b2": {}
+            }
+        },
+        "flxGroupcountry": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "f21d6599e2c646db87c2e4f88fb7a1ef",
+                "srcKUID": "u5048ae0da2949669f35dbc66407c63b",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxGroupdetails": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "g941e7e261de4e04beaa5ebef9b6de4a",
+                "srcKUID": "uc5b1391fd1948a1a196bfa4ce31566e",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxGroupstate": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "b6ccde3f28a94654985197c6f80d584e",
+                "srcKUID": "ub136731a34c44e794771b9b15fe10bb",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxGroupzipcode": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "f951ef952c4c4e83a7e41fc262851d89",
+                "srcKUID": "u56c860678e44d5ca2183884fdd55ea1",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxHeader": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "e7f11b793e964167811006e1108d09e0",
+                "srcKUID": "ue38a82b71064075b66c7e10d0e344fd",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxMainPopup": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "h5b64d07dca64311a739973126850f7e",
+                "srcKUID": "ue9969b45cc542b487ca9fad28511853",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxNameDetails": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "e5e4c73b0d714b1db7906c8854e50aec",
+                "srcKUID": "ubac6650522e4c4ab0c71da8d9f0c524",
+                "wType": "FlexContainer"
+            },
+            "responsiveData": {
+                "b2": {}
+            },
+            "top": {
+                "Default": {
+                    "type": "string",
+                    "value": "8dp"
+                }
+            }
+        },
+        "flxPhoneNumber": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "e772797d0c5e412c8b78e7db962667a1",
+                "srcKUID": "u0a559efd14148e5987c9e29e0e0fa57",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxRadioBtnActive": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "be65606c8076488d82663b13d2bee5e4",
+                "srcKUID": "ufc68f45ed974834adb436eb0eb66cf0",
+                "wType": "FlexContainer"
+            },
+            "isVisible": true,
+            "responsiveData": {}
+        },
+        "flxRadioBtnDeactive": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "cc9e7fe527b4438d9a458ac74ef7659c",
+                "srcKUID": "u2edaebe9e7d49c98b6281d0b0368584",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxRoleContainer": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "defbe485a74046c09dbf00dc44d2600f",
+                "srcKUID": "uc946edd4aa540d3b5b8f131ec1f09a2",
+                "wType": "FlexContainer"
+            },
+            "isVisible": false,
+            "responsiveData": {}
+        },
+        "flxState": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "j16279049bd447caa53b3feaf09ea6a6",
+                "srcKUID": "u4b6d0a7e62a41cfa0359663c18d89f7",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxStateContainer": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "bc772e4661dc4538b8ce5efc71d1ce77",
+                "srcKUID": "u02eeb20c282462fbdd91d541a3858eb",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxTitle": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "be0cf02c076849318ef1f4e2cc4e6554",
+                "srcKUID": "uc4e954d43ed47f18bc5b02a62d5c3b6",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxcountrydropdown": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "c1fcaddbe96c49d2abc0a79f607950e3",
+                "srcKUID": "u140c68de79849c4b3d7ef3e8b619f3d",
+                "wType": "FlexScrollContainer"
+            }
+        },
+        "flxstatedropdown": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "f2bb8c397fc6455cad7be34f694648f5",
+                "srcKUID": "u8e1a24696d44339bc475e3f316eed05",
+                "wType": "FlexScrollContainer"
+            }
+        },
+        "flxzipcode": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "d0b7abab2fa94edda52747381078c47d",
+                "srcKUID": "uf59d7a1b96d4d2fa3dd45f7440c03c0",
+                "wType": "FlexContainer"
+            }
+        },
+        "imgClose": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "d3268a5e4ba8405f9178fd94d548ebf5",
+                "srcKUID": "udb1aec7af1c47b2a81df3867d5f7ae0",
+                "wType": "Image"
+            },
+            "centerY": {
+                "Default": {
+                    "type": "string",
+                    "value": ""
+                }
+            },
+            "responsiveData": {
+                "b2": {},
+                "b3": {},
+                "b4": {}
+            },
+            "src": "closeicon.png",
+            "top": {
+                "Default": {
+                    "type": "string",
+                    "value": "6dp"
+                }
+            }
+        },
+        "imgCountry": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "a69e59f6f390418d98cf89fdf9679ef2",
+                "srcKUID": "u586203ba6ad4bcc9cb4bcee141b34f6",
+                "wType": "Image"
+            }
+        },
+        "imgSelectAccount": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "a90fa5a2a1de4783acd7a53ac3ddf925",
+                "srcKUID": "u33864edd4a24d69bf3146b964a3d4aa",
+                "wType": "Image"
+            },
+            "src": "downbriicon.png"
+        },
+        "imgSelectCountryCode": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "a0d96c16af7448689f9f26198feb8649",
+                "srcKUID": "u27e081783a040e98d55607962a57981",
+                "wType": "Image"
+            },
+            "src": "downarrow.png"
+        },
+        "imgSelectState": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "b78ae760ce90492b8acfe7b806efcf2c",
+                "srcKUID": "ud6fa0ae87044e719419f0792a47de2b",
+                "wType": "Image"
+            }
+        },
+        "imgSelectcountry": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "ad71cbe4c9bf498f903c6dac9d6e470a",
+                "srcKUID": "u256884fb1e54aec89f213d84fbe0724",
+                "wType": "Image"
+            },
+            "src": "downbriicon.png"
+        },
+        "lblActive": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "e141303f410a458588cbce2bfc9313e8",
+                "srcKUID": "uc6e4f46b5da4f8dac2d6232a8032be7",
+                "wType": "Label"
+            },
+            "i18n_text": "i18n.BRI.Activate",
+            "responsiveData": {},
+            "text": "Activate"
+        },
+        "lblDeactive": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "bb428dfd6c534f029b162e0d3c7a84ed",
+                "srcKUID": "u5f5f985a34c49c7b5ab7c3e6bfaf429",
+                "wType": "Label"
+            },
+            "i18n_text": "i18n.BRI.Deactivate",
+            "responsiveData": {},
+            "text": "Deactivate"
+        },
+        "lblEmail": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "g9cadc16047c495496ccaac9163685c9",
+                "srcKUID": "ua43d49108994d308c053f81a97f7608",
+                "wType": "Label"
+            }
+        },
+        "lblError": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "h2831d57c1f940a3b7d368715f1cfdc6",
+                "srcKUID": "ufc5baadd6094c5cbf2c7097d7f222d9",
+                "wType": "Label"
+            }
+        },
+        "lblErrorActive": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "c4cea2218bb94d1d8ca2f5f7a6916936",
+                "srcKUID": "ud71eaeb565b430a80b477a8d509878f",
+                "wType": "Label"
+            }
+        },
+        "lblErrorAddress": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "i58fb17f4f9d488280493d520341e0ca",
+                "srcKUID": "u62e6cf2193a4dbab01245ebd4eb3ad0",
+                "wType": "Label"
+            }
+        },
+        "lblErrorEnterName": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "bc2e60717c1b43e5b23233ad86259a7e",
+                "srcKUID": "uccf46aec4fc464d8600a468d47da896",
+                "wType": "Label"
+            }
+        },
+        "lblErrorEnterPhone": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "a239a0fb2ff44792b091c913e338c590",
+                "srcKUID": "ub430a243ffa4885baf4d711e9c24377",
+                "wType": "Label"
+            }
+        },
+        "lblErrorLine2": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "c142e3e5e81747e0a65552545e2b91d3",
+                "srcKUID": "u82f939789234f75aa38f880a4457088",
+                "wType": "Label"
+            }
+        },
+        "lblErrorPhoneNumber": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "d4acd7a8b4814972821e080d7cec8803",
+                "srcKUID": "u0d700b013e2487797d75d7b002e7141",
+                "wType": "Label"
+            }
+        },
+        "lblErrorSate": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "df5af7d2eeb14d9b88bd5396d8f56b57",
+                "srcKUID": "udad313cb5c341b2a1f98e8c4e7ae79e",
+                "wType": "Label"
+            }
+        },
+        "lblErrorcity": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "i49a17eafe1d4b89ae8564bcbd0d1ed9",
+                "srcKUID": "u689fc8b655e43998b1fe27cfe32cf4b",
+                "wType": "Label"
+            }
+        },
+        "lblErrorcountry": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "c38ff04182e2441fb1ae4a9aaaa431e1",
+                "srcKUID": "u06121e3696449ae9c0d3242ae5140e9",
+                "wType": "Label"
+            }
+        },
+        "lblMakeFilled": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "b8d025b328aa474e992d8fb05acbfc8b",
+                "srcKUID": "u6a95bf7e7ef42b4a3b435a97d53e7dc",
+                "wType": "Label"
+            },
+            "isVisible": false,
+            "responsiveData": {}
+        },
+        "lblSelectedAccount": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "d6ce3eae2b764e069ba7d65f3b574b6c",
+                "srcKUID": "uaa09c89a3e644a59a1fd379a9eeb6a7",
+                "wType": "Label"
+            }
+        },
+        "lblSelectedCountryCode": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "ab703c9b9d1d495dbd1f139c28df0634",
+                "srcKUID": "ue37088c0d704672962ff7101c9580a7",
+                "wType": "Label"
+            }
+        },
+        "lblZipCode": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "c03561f8a64a42fcaca264be76e96b28",
+                "srcKUID": "u5fd24f451fc479586ff51bc131da986",
+                "wType": "Label"
+            }
+        },
+        "lblpopupTitle": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "cd062a8a5d1d4cecae1454d7063a2587",
+                "srcKUID": "u05d14a642fb4b23acc785b7d4024c65",
+                "wType": "Label"
+            },
+            "responsiveData": {
+                "b2": {},
+                "b3": {},
+                "b4": {}
+            },
+            "text": "Manage User: John Doe",
+            "top": {
+                "Default": {
+                    "type": "string",
+                    "value": "4dp"
+                }
+            }
+        },
+        "rTxEditFieldName": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "ff2972ba6c1944bf98cbecca1b6e9a17",
+                "srcKUID": "uaa042a8a6524314b16707584d677ffd",
+                "wType": "RichText"
+            }
+        },
+        "rTxEmail": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "f01c0595b3134819ab2dfe5df12a35b6",
+                "srcKUID": "ua999892da914b9b9e966acebe6bc678",
+                "wType": "RichText"
+            },
+            "i18n_text": "i18n.BRI.fullName",
+            "responsiveData": {
+                "b2": {},
+                "b3": {},
+                "b4": {}
+            },
+            "text": "Full Name<label style=\"color:#FF0000\"></label>"
+        },
+        "rTxName": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "i2a8966e5b5544fe8d3467f4c5c58439",
+                "srcKUID": "u3a4a096816d4964959b82282ccd38d2",
+                "wType": "RichText"
+            },
+            "i18n_text": "i18n.BRI.userId",
+            "responsiveData": {
+                "b2": {},
+                "b3": {},
+                "b4": {}
+            },
+            "text": "User ID<label style=\"color:#FF0000\"></label>"
+        },
+        "rTxstate": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "g9d5c2ccbfc24e5f827e578d293fda34",
+                "srcKUID": "u6912d1e76f74425a2fc2ed4361a809c",
+                "wType": "RichText"
+            }
+        },
+        "rtxAddress": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "j2fb7766a2344b9d9ce3711edea411f7",
+                "srcKUID": "ue4da7af6a3947d281e10a45f77d5b76",
+                "wType": "RichText"
+            },
+            "i18n_text": "i18n.BRI.userRole",
+            "responsiveData": {
+                "b2": {},
+                "b3": {},
+                "b4": {}
+            },
+            "text": "User Role<label style=\"color:#FF0000\"></label>"
+        },
+        "rtxAddressline2": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "ib0dd1bcf1e847bc8ed0da18e78a27db",
+                "srcKUID": "ub412a05da05484badef7ca8e57ed840",
+                "wType": "RichText"
+            },
+            "i18n_text": "i18n.BRI.emailID",
+            "responsiveData": {
+                "b2": {},
+                "b3": {},
+                "b4": {}
+            },
+            "text": "Email ID<label style=\"color:#FF0000\"></label>"
+        },
+        "rtxCity": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "b721948f04994cdba74314ca4fb2b2e4",
+                "srcKUID": "u2307366d2a947f18517edfa83cb329a",
+                "wType": "RichText"
+            }
+        },
+        "rtxCountry": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "i0e59a0ee0ee4ceba0790acbcb0e2c7f",
+                "srcKUID": "ua984458249f410690df4dc6ebef26a6",
+                "wType": "RichText"
+            }
+        },
+        "rtxPhoneNumber": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "j0864949d3b040bc8ad0f418bf07819d",
+                "srcKUID": "uc5e90c58ae145a98a140e0a2606b937",
+                "wType": "RichText"
+            },
+            "i18n_text": "i18n.BRI.phoneNumber",
+            "responsiveData": {
+                "b2": {},
+                "b3": {},
+                "b4": {}
+            },
+            "text": "Phone Number<label style=\"color:#FF0000\"></label>"
+        },
+        "rtxSelected": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "ff379d7de0c94405ad19dbb2432bbfb6",
+                "srcKUID": "uc67210c5095451595317d8abc3e05a4",
+                "wType": "RichText"
+            },
+            "i18n_text": null,
+            "responsiveData": {
+                "b2": {},
+                "b3": {},
+                "b4": {}
+            },
+            "text": "Status<label style=\"color:#FF0000\">*</label>"
+        },
+        "rtxZipcode": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "f133a986bb1747e0a3038905dae9ab2c",
+                "srcKUID": "uf59960b942c4ceb96815e7da69bf4f4",
+                "wType": "RichText"
+            }
+        },
+        "segAccount": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "f38fd31eccc5479db47fc4a3a6d76d86",
+                "srcKUID": "uf2628802699417fb00bcb001e9d109b",
+                "wType": "Segment"
+            }
+        },
+        "segAccountContainer": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "b7a24add0c54464e8f456b17f565bc30",
+                "srcKUID": "uf617b6cff5c4b43bae0415bd0b1a23a",
+                "wType": "Segment"
+            }
+        },
+        "segCountry": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "d559467e214845c9a522de7026bb0cb7",
+                "srcKUID": "u5cfd96706a94c66ba9a639a6be9468f",
+                "wType": "Segment"
+            }
+        },
+        "slxInearConatiner": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "idc7bcf681684e08b9f5985081d00d32",
+                "srcKUID": "ud346da53a954aee9e0435fb286c02c0",
+                "wType": "FlexContainer"
+            }
+        },
+        "txtAccount": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "h3d1f4e3da2b4cdba18e42e8b7032ff7",
+                "srcKUID": "ubcad36eaaa44e51a603f8fe0cf8f39a",
+                "wType": "TextField"
+            },
+            "responsiveData": {
+                "b2": {
+                    "text": null
+                }
+            }
+        },
+        "txtAddress": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "c4f1260c4dec4c36aa594ba9918e1066",
+                "srcKUID": "u04106a7d8884c46bd119cefeebf1aed",
+                "wType": "TextField"
+            },
+            "placeholder": "",
+            "responsiveData": {
+                "b2": {}
+            }
+        },
+        "txtAddressline2": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "aade0b7399bb4d0bbf6f14723f96cb4a",
+                "srcKUID": "u7b14c82908b48da826ae49470c388dd",
+                "wType": "TextField"
+            },
+            "placeholder": "",
+            "responsiveData": {
+                "b2": {}
+            }
+        },
+        "txtCity": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "ge0b414fd9694fa6a61d493968308ded",
+                "srcKUID": "ua7d8ff24d4a48e08355479bc3629eda",
+                "wType": "TextField"
+            }
+        },
+        "txtCountry": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "e25a2b28d17d4e56918b07faf3d30849",
+                "srcKUID": "u1da60d4c41d4749ba943d4d87247e06",
+                "wType": "TextField"
+            }
+        },
+        "txtEmail": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "f2b8a8ab450a414dad2a3eefa53dc38b",
+                "srcKUID": "u34390d75b6745fca851fd3f3c9233f5",
+                "wType": "TextField"
+            },
+            "placeholder": "",
+            "responsiveData": {
+                "b2": {}
+            }
+        },
+        "txtEnterName": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "c07e5154b59546f08191b0b8a1720c70",
+                "srcKUID": "u175c31d74f2452983f57c0c0ac7a1fd",
+                "wType": "TextField"
+            },
+            "placeholder": "",
+            "responsiveData": {
+                "b2": {}
+            }
+        },
+        "txtEnterPhoneNumber": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "c0871e2450444fd1b95bda4c4d811cef",
+                "srcKUID": "uf530dd173504e0b8b5c67043bfb986c",
+                "wType": "TextField"
+            },
+            "placeholder": "",
+            "responsiveData": {
+                "b3": {}
+            }
+        },
+        "txtState": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "id3ad9d788a447f7af105e4238c92687",
+                "srcKUID": "u93f1210df7b48739f8d4bf5c03ef7af",
+                "wType": "TextField"
+            }
+        },
+        "txtZipCode": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "fa664be4b8394687a6d483d3c1f4af56",
+                "srcKUID": "u5a7b12025014bb3805781db230372e1",
+                "wType": "TextField"
+            }
+        }
+    },
+    "enablescrolling": true,
+    "id": "addRole",
+    "info": null,
+    "iscustomlayout": false,
+    "isdatareferenced": false,
+    "isvisible": true,
+    "kuid": "ia5254606275484198a49af4f9c7befa",
+    "layouttype": 2,
+    "masterType": 0,
+    "name": "kony.ui.UserWidgetInstance",
+    "parent": "flxRolesPopup",
+    "pf": "frmCustomerMaintanence",
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "retainflowhorizontalalignment": false,
+    "snapgridsize": 10,
+    "snaptogrid": true,
+    "sourceUserWidget": "ua44e01e9b6d470ba4acc9e48d50d2ec",
+    "wType": "UserWidgetInstance",
+    "zindex": 1
+}

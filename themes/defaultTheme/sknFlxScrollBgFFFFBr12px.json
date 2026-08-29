@@ -1,0 +1,94 @@
+{
+    "android": {
+        "font_name": "default",
+        "isForked": true,
+        "shadow": {
+            "br": 6,
+            "color": "00000019",
+            "inner": false,
+            "nm": 0,
+            "x": 0,
+            "y": 2
+        }
+    },
+    "androidwearos": {
+        "font_name": "default"
+    },
+    "background_color": "ffffffff",
+    "bg_type": "one",
+    "border_color": "ff00ffff",
+    "border_radius": 0,
+    "border_style": "custom",
+    "border_type": 0,
+    "border_width": 1,
+    "desktopweb": {
+        "border_type": 0,
+        "bottom_left_border_color": "ffffffff",
+        "bottom_left_border_radius": "12",
+        "bottom_left_border_style": "rc",
+        "bottom_left_border_width": "1",
+        "bottom_right_border_color": "ffffffff",
+        "bottom_right_border_radius": "12",
+        "bottom_right_border_style": "rc",
+        "bottom_right_border_width": 1,
+        "font_name": "Helvetica",
+        "isForked": true,
+        "shadow": {
+            "br": 6,
+            "color": "00000019",
+            "inner": false,
+            "nm": 0,
+            "x": 0,
+            "y": 2
+        },
+        "top_left_border_color": "ffffffff",
+        "top_left_border_style": "plain",
+        "top_left_border_width": "0",
+        "top_right_border_color": "ffffffff",
+        "top_right_border_radius": "0",
+        "top_right_border_style": "rc",
+        "top_right_border_width": "1"
+    },
+    "ipad": {
+        "font_name": "System",
+        "isForked": true,
+        "shadow": {
+            "br": 6,
+            "color": "00000019",
+            "inner": false,
+            "nm": 0,
+            "x": 0,
+            "y": 2
+        }
+    },
+    "iphone": {
+        "font_name": "System",
+        "isForked": true,
+        "shadow": {
+            "br": 6,
+            "color": "00000019",
+            "inner": false,
+            "nm": 0,
+            "x": 0,
+            "y": 2
+        }
+    },
+    "isDefaultSkin": false,
+    "kuid": "sc7621e63a0c4e1f8502d079da93815a",
+    "tabrcandroid": {
+        "font_name": "default",
+        "isForked": true,
+        "shadow": {
+            "br": 6,
+            "color": "00000019",
+            "inner": false,
+            "nm": 0,
+            "x": 0,
+            "y": 2
+        }
+    },
+    "wType": "FlexScrollContainer",
+    "watchos": {
+        "font_name": "System"
+    }
+}

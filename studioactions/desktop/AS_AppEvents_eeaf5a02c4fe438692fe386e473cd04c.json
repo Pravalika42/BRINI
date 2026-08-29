@@ -1,0 +1,17 @@
+{
+    "AS_AppEvents_eeaf5a02c4fe438692fe386e473cd04c": {
+        "id": "AS_AppEvents_eeaf5a02c4fe438692fe386e473cd04c",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "language": "js",
+        "actions": [{
+            "id": "ADD_SNIPPET_f892ac86b0ea45f6ae3e38bddaea076e",
+            "type": "ADD_SNIPPET",
+            "codeSnippet": "var self = this;\r\n        var qpExists = window.location.href.indexOf(\"qp=\");\r\n        if (qpExists !== -1) {\r\n            return \"frmDashboard\";\r\n        } else {\r\n            return \"frmLogin\";\r\n        }",
+            "parentId": null
+        }]
+    }
+}

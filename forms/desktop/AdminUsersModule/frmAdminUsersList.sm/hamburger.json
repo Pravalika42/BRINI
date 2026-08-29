@@ -1,0 +1,207 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizUserWidget",
+    "DNDConfig": null,
+    "_children_": [],
+    "_height_": {
+        "type": "ref",
+        "value": "preferred"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 1,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_percent_": true,
+    "_skin_": "s89853aafd734b5ebabd17a7d5b2844c",
+    "_top_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "areflexpropsreferenced": false,
+    "autogrowmode": 1,
+    "canUpdateUI": true,
+    "clipbounds": false,
+    "containerweight": 0,
+    "dataDiffs": {
+        "flxHamburger": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "c95b10423a654673914c7da300121c06",
+                "srcKUID": "cbc5fa5bcb1f40d68bfcf7f4c9f5f412",
+                "wType": "FlexContainer"
+            },
+            "autogrowMode": {
+                "Default": 0
+            },
+            "height": {
+                "Default": {
+                    "type": "string",
+                    "value": "600dp"
+                }
+            },
+            "left": {
+                "Default": {
+                    "type": "string",
+                    "value": "5.97%"
+                }
+            },
+            "responsiveData": {
+                "b1": {
+                    "left": {
+                        "type": "string",
+                        "value": "4.97%"
+                    },
+                    "right": {
+                        "type": "string",
+                        "value": "4.97%"
+                    }
+                }
+            },
+            "right": {
+                "Default": {
+                    "type": "string",
+                    "value": "5.97%"
+                }
+            }
+        },
+        "flxMainContainer": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "e00e37e7285540c68630d442ab03005d",
+                "srcKUID": "b17b61d01cb0431391c76644dba8816d",
+                "wType": "FlexContainer"
+            },
+            "autogrowMode": {
+                "Default": 1
+            },
+            "height": {
+                "Default": {
+                    "type": "ref",
+                    "value": "preferred"
+                }
+            },
+            "responsiveData": {}
+        },
+        "flxMenuItem": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "ed845d7533394933b150edaabd6c0e12",
+                "srcKUID": "b7536bd8f49e4d55a65aec53c91ed8a7",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxMenuItemCollapse": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "f475d81cf07346b4942a866eec643a6d",
+                "srcKUID": "bb54bbc156c4451a83feddbd313cdd62",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxSubMenu": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "d4a7b07e594b46168d97ad56279e5d04",
+                "srcKUID": "c2d00d066fd94753aa065f7569c167f6",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxSubMenuItem": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "ae092dc9add04294bdd6b75c9fa3dba1",
+                "srcKUID": "bc17d914ee7f4a188a71ee9680ecc699",
+                "wType": "FlexContainer"
+            }
+        },
+        "hamburger": {
+            "__events__": {},
+            "__info__": {
+                "isRoot": true,
+                "kuid": "f5639233e05343fdaa41762df1c5f20f",
+                "srcKUID": "h83073e6980c4348b1661e2b79bfd6f0",
+                "wType": "FlexContainer"
+            },
+            "autogrowMode": {
+                "Default": 1
+            },
+            "height": {
+                "Default": {
+                    "type": "ref",
+                    "value": "preferred"
+                }
+            },
+            "responsiveData": {}
+        },
+        "imgCollapseMenuItem": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "f3585c3c3ccc457d9ffe16a5d121b5bd",
+                "srcKUID": "i4604f64d39042c9a9c6194771fec7f0",
+                "wType": "Image"
+            },
+            "src": "downarrow.png"
+        },
+        "lblMenuItemIcon": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "d9c4d4fa3f254d86ac7d73dd2e9cbde9",
+                "srcKUID": "dc7ccc2bf400415ab7cf6b31fec4e972",
+                "wType": "Image"
+            },
+            "src": "imagedrag.png"
+        },
+        "lblMenuItemTitle": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "gef658bb48c64d9b9d93d875c926f50d",
+                "srcKUID": "fd406873b9724528875ed1c53b7d7f27",
+                "wType": "Label"
+            }
+        },
+        "lblMyAccounts": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "jdabfb5cae95406f90f981035caa3e31",
+                "srcKUID": "j992a86e7f5f4c5493828750434b481a",
+                "wType": "Label"
+            }
+        }
+    },
+    "enablescrolling": true,
+    "id": "hamburger",
+    "info": null,
+    "iscustomlayout": false,
+    "isdatareferenced": false,
+    "isvisible": true,
+    "kuid": "f5639233e05343fdaa41762df1c5f20f",
+    "layouttype": 2,
+    "masterType": 0,
+    "name": "kony.ui.UserWidgetInstance",
+    "parent": "flxLeft",
+    "pf": "frmAdminUsersList",
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "retainflowhorizontalalignment": false,
+    "snapgridsize": 10,
+    "snaptogrid": true,
+    "sourceUserWidget": "h83073e6980c4348b1661e2b79bfd6f0",
+    "wType": "UserWidgetInstance",
+    "zindex": 1
+}

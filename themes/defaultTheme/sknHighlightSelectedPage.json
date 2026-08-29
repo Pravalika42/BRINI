@@ -1,0 +1,83 @@
+{
+  "android": {
+    "background_color": "cce8ffff",
+    "bg_type": "one",
+    "font_name": "default",
+    "font_size": 44,
+    "isForked": true
+  },
+  "androidwearos": {
+    "background_color": "cce8ffff",
+    "bg_type": "one",
+    "font_name": "default",
+    "font_size": 57,
+    "isForked": true
+  },
+  "background_color": "00000000",
+  "bg_type": "one",
+  "border_color": "424242ff",
+  "border_style": "plain",
+  "border_type": 0,
+  "border_width": 0,
+  "desktopweb": {
+    "background_color": "cce8ffff",
+    "bg_type": "one",
+    "border_type": 0,
+    "bottom_left_border_color": "cce8ffff",
+    "bottom_left_border_radius": "4",
+    "bottom_left_border_style": "rc",
+    "bottom_left_border_width": "1",
+    "bottom_right_border_color": "cce8ffff",
+    "bottom_right_border_radius": "4",
+    "bottom_right_border_style": "rc",
+    "bottom_right_border_width": "1",
+    "customCSS": ".sknLbl29292916px {\r\n    text-decoration:underline;\r\n    display:inline-block;\r\n}z",
+    "font_name": "Helvetica",
+    "font_size": 100,
+    "isCustomCSSEnabled": false,
+    "isForked": true,
+    "top_left_border_color": "cce8ffff",
+    "top_left_border_radius": "4",
+    "top_left_border_style": "rc",
+    "top_left_border_width": "1",
+    "top_right_border_color": "cce8ffff",
+    "top_right_border_radius": "4",
+    "top_right_border_style": "rc",
+    "top_right_border_width": "1"
+  },
+  "fontSizeInPx": true,
+  "font_color": "292929ff",
+  "font_name": "iphoneSystem",
+  "font_size": 100,
+  "font_style": "normal",
+  "font_weight": "400",
+  "ipad": {
+    "background_color": "cce8ffff",
+    "bg_type": "one",
+    "font_name": "System",
+    "font_size": 57,
+    "isForked": true
+  },
+  "iphone": {
+    "background_color": "cce8ffff",
+    "bg_type": "one",
+    "font_name": "System",
+    "font_size": 40,
+    "isForked": true
+  },
+  "isDefaultSkin": false,
+  "kuid": "sde7487768d2430e9e60ce12ba059bab",
+  "tabrcandroid": {
+    "background_color": "cce8ffff",
+    "bg_type": "one",
+    "font_name": "default",
+    "font_size": 95,
+    "isForked": true
+  },
+  "wType": "Label",
+  "watchos": {
+    "font_name": "System",
+    "font_size": 57,
+    "isForked": false
+  }
+}

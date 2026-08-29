@@ -1,0 +1,228 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizUserWidget",
+    "DNDConfig": null,
+    "_children_": [],
+    "_height_": {
+        "type": "ref",
+        "value": "preferred"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 1,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_percent_": true,
+    "_skin_": "s89853aafd734b5ebabd17a7d5b2844c",
+    "_top_": {
+        "type": "number",
+        "value": ""
+    },
+    "_width_": {
+        "type": "string",
+        "value": "38%"
+    },
+    "android": {},
+    "androidwearos": {},
+    "areflexpropsreferenced": false,
+    "autogrowmode": 1,
+    "canUpdateUI": true,
+    "centerx": {
+        "type": "string",
+        "value": "50%"
+    },
+    "centery": {
+        "type": "string",
+        "value": "50%"
+    },
+    "clipbounds": false,
+    "containerweight": 0,
+    "dataDiffs": {
+        "ErrorMessage": {
+            "__events__": {},
+            "__info__": {
+                "isRoot": true,
+                "kuid": "a77399ee105e4c9e9a4ffe75925fc509",
+                "srcKUID": "ucc7e02a34c2429db86e015f53a28b34",
+                "wType": "FlexContainer"
+            },
+            "centerY": {
+                "Default": {
+                    "type": "string",
+                    "value": "50%"
+                }
+            },
+            "responsiveData": {
+                "b1": {
+                    "centerY": {
+                        "type": "string",
+                        "value": ""
+                    },
+                    "top": {
+                        "type": "string",
+                        "value": "20%"
+                    },
+                    "width": {
+                        "type": "string",
+                        "value": "40%"
+                    }
+                },
+                "b2": {
+                    "width": {
+                        "type": "string",
+                        "value": "55%"
+                    }
+                },
+                "b3": {
+                    "width": {
+                        "type": "string",
+                        "value": "85%"
+                    }
+                },
+                "b4": {
+                    "width": {
+                        "type": "string",
+                        "value": "38%"
+                    }
+                }
+            },
+            "top": {
+                "Default": {
+                    "type": "number",
+                    "value": ""
+                }
+            },
+            "width": {
+                "Default": {
+                    "type": "string",
+                    "value": "38%"
+                }
+            }
+        },
+        "btnOk": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "i3cf2b5ede464a55b1340f2d3c92ddd0",
+                "srcKUID": "uf46ab81bee54067953b4fbd744618ef",
+                "wType": "Button"
+            },
+            "responsiveData": {
+                "b1": {},
+                "b2": {},
+                "b3": {}
+            },
+            "text": "OK"
+        },
+        "flxButton": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "ecef17136b5a49179b0047a304a5bd49",
+                "srcKUID": "u33f96a06a2144d2862ab7eed627aed4",
+                "wType": "FlexContainer"
+            }
+        },
+        "flxErrorContent": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "ha97727613e2421e97b1d25a41f1883c",
+                "srcKUID": "u03248dfe681480d8cc647a3e89122e1",
+                "wType": "FlexContainer"
+            }
+        },
+        "imgError": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "cbb69725161240d5b33c8c6d871dea9b",
+                "srcKUID": "u0ff49eaba55443d9a798a9e62ade9d0",
+                "wType": "Image"
+            },
+            "src": "failureicon.png"
+        },
+        "lblErrorDescription": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "hf90eca2eecb4facbeb460caa31a5c7f",
+                "srcKUID": "uc1369a8704f485699955eb3909c324e",
+                "wType": "Label"
+            },
+            "i18n_text": "i18n.BRI.serverFailureMessage",
+            "responsiveData": {
+                "b1": {},
+                "b2": {},
+                "b3": {}
+            },
+            "text": ""
+        },
+        "lblFailed": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "a8adc40f1cb1408d8e9a7e1a77079c60",
+                "srcKUID": "u074cfe389af4e8790aa8a97835598d4",
+                "wType": "Label"
+            }
+        }
+    },
+    "desktopweb": {},
+    "enablescrolling": true,
+    "id": "ErrorMessage",
+    "info": null,
+    "ipad": {},
+    "iphone": {},
+    "iscustomlayout": false,
+    "isdatareferenced": false,
+    "isvisible": true,
+    "kuid": "a77399ee105e4c9e9a4ffe75925fc509",
+    "layouttype": 2,
+    "masterType": 0,
+    "name": "kony.ui.UserWidgetInstance",
+    "parent": "flxConfirmPopup",
+    "pf": "frmInboxMessages",
+    "responsiveData": {
+        "b1": {
+            "centerY": {
+                "type": "string",
+                "value": ""
+            },
+            "top": {
+                "type": "string",
+                "value": "20%"
+            },
+            "width": {
+                "type": "string",
+                "value": "40%"
+            }
+        },
+        "b2": {},
+        "b3": {
+            "width": {
+                "type": "string",
+                "value": "85%"
+            }
+        },
+        "b4": {}
+    },
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "retainflowhorizontalalignment": false,
+    "snapgridsize": 10,
+    "snaptogrid": true,
+    "sourceUserWidget": "ucc7e02a34c2429db86e015f53a28b34",
+    "spabb": {},
+    "tabrcandroid": {},
+    "vizProps": {
+        "hidewidgethierarchy": false
+    },
+    "wType": "UserWidgetInstance",
+    "zindex": 1
+}

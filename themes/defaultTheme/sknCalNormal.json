@@ -1,0 +1,88 @@
+{
+  "android": {
+    "background_color": "00000000",
+    "bg_type": "one",
+    "font_color": "adadadff",
+    "font_name": "default",
+    "font_size": 33,
+    "isForked": true
+  },
+  "androidwearos": {
+    "background_color": "00000000",
+    "bg_type": "one",
+    "font_color": "adadadff",
+    "font_name": "default",
+    "font_size": 43,
+    "isForked": true
+  },
+  "background_color": "ffffff00",
+  "bg_type": "one",
+  "border_color": "d3d4d4ff",
+  "border_style": "rc",
+  "border_type": 0,
+  "border_width": 1,
+  "desktopweb": {
+    "background_color": "00000000",
+    "bg_type": "one",
+    "bottom_left_border_color": "403e40ff",
+    "bottom_left_border_radius": 10,
+    "bottom_left_border_style": "rc",
+    "bottom_left_border_width": 1,
+    "bottom_right_border_color": "403e40ff",
+    "bottom_right_border_radius": 10,
+    "bottom_right_border_style": "rc",
+    "bottom_right_border_width": 1,
+    "customCSS": "div[theme=\"modern\"] .-kony-calendar-header {\r\n    background-color: #004b8d !important;\r\n    font-family: \"dax-regular\" !important;  \r\n}\r\ndiv[kr='header'] div[kr='month'] div[kdropdown] input, div[kr='header'] div[kr='year'] div[kdropdown] input {\r\n    border: 1px solid #b3b3b3!important;\r\n    font-family: \"dax-regular\" !important;\r\n    font-size: 15px !important;\r\n}\r\ndiv[theme=\"modern\"] div[kr=\"weekdays\"] {\r\n    font-size: 15px !important;\r\n    font-family: \"dax-regular\" !important;\r\n    color: #505050!important;\r\n}\r\ndiv[theme=\"modern\"] div[kr=\"title\"] {\r\n    display: none !important;\r\n}\r\n div[theme=\"modern\"] .-kony-calendar-grid{\r\n    box-shadow: 0px -1px 8px 2px #b3b3b3 !important;\r\n    margin-top: 2px !important;\r\n}\r\ndiv[kw=\"Calendar\"] > img, div[kw=\"ListBox\"][kv=\"editableview\"] > img{\r\n   padding: 12px !important;\r\n   opacity: 0.5 !important;\r\n}\r\ndiv[kw=\"Calendar\"], div[kw=\"ListBox\"][kv=\"editableview\"]{\r\n    height: 100% !important;\r\n    outline: none !important;\r\n}\r\ndiv[kdropdown] {\r\n    font-family: \"dax-regular\" !important;\r\n    font-size: 15px !important;\r\n    color: #505050 !important;\r\n    letter-spacing: 0.18px;\r\n}\r\ndiv[theme=\"modern\"] div[kr=\"weekdays\"] {\r\n    font-size: 15px !important;\r\n}",
+    "font_color": "adadadff",
+    "font_name": "BRIDigitalText-Regular",
+    "font_size": 75,
+    "isCustomCSSEnabled": false,
+    "isForked": true,
+    "top_left_border_color": "403e40ff",
+    "top_left_border_radius": 10,
+    "top_left_border_style": "rc",
+    "top_left_border_width": 1,
+    "top_right_border_color": "403e40ff",
+    "top_right_border_radius": 10,
+    "top_right_border_style": "rc",
+    "top_right_border_width": 1
+  },
+  "fontSizeInPx": true,
+  "font_color": "d3d4d4ff",
+  "font_name": "iphoneSystem",
+  "font_size": 35,
+  "font_style": "normal",
+  "font_weight": "400",
+  "ipad": {
+    "background_color": "00000000",
+    "bg_type": "one",
+    "font_color": "adadadff",
+    "font_name": "System",
+    "font_size": 43,
+    "isForked": true
+  },
+  "iphone": {
+    "background_color": "00000000",
+    "bg_type": "one",
+    "font_color": "adadadff",
+    "font_name": "System",
+    "font_size": 30,
+    "isForked": true
+  },
+  "isDefaultSkin": false,
+  "kuid": "s8edacd00ae147b48db0d1e603c1c584",
+  "tabrcandroid": {
+    "background_color": "00000000",
+    "bg_type": "one",
+    "font_color": "adadadff",
+    "font_name": "default",
+    "font_size": 71,
+    "isForked": true
+  },
+  "wType": "Calendar",
+  "watchos": {
+    "font_name": "System",
+    "font_size": 50,
+    "isForked": false
+  }
+}

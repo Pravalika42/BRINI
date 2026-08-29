@@ -1,0 +1,20 @@
+{
+    "models": {
+        "desktop": {
+            "1366": {
+                "class": "GraphLinksModel",
+                "linkDataArray": [],
+                "nodeDataArray": [
+                    {
+                        "formKUID": "jc5f05ac34e44e74b5488b6debb56cec",
+                        "formName": "Form1",
+                        "isStartupForm": true,
+                        "key": "jc5f05ac34e44e74b5488b6debb56cec",
+                        "loc": "8 24.7544921875",
+                        "thumbnailURL": null
+                    }
+                ]
+            }
+        }
+    }
+}

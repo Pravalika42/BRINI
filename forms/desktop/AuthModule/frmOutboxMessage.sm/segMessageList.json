@@ -1,0 +1,204 @@
+{
+    "@class": "com.kony.gen.viz.model.container.KVizSegment2",
+    "DNDConfig": null,
+    "_bottom_": {
+        "type": "string",
+        "value": "56dp"
+    },
+    "_data_": [
+        {
+            "btnTransfer": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": ""
+            },
+            "imgAttachementBg": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": ""
+            },
+            "imgLink": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": ""
+            },
+            "imgStatus": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": ""
+            },
+            "lblCategory": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": ""
+            },
+            "lblCustomerName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": ""
+            },
+            "lblDaye": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": ""
+            },
+            "lblHyphen": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": ""
+            },
+            "lblNumber": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": ""
+            },
+            "lblRequestID": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": ""
+            },
+            "lblStatus": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": ""
+            },
+            "lblTime": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": ""
+            },
+            "lblTimeing": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": ""
+            },
+            "lblTransfer": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": ""
+            },
+            "lblTransferDetails": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": ""
+            },
+            "lblUserId": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": ""
+            }
+        }
+    ],
+    "_height_": {
+        "type": "ref",
+        "value": "preferred"
+    },
+    "_indicator_": "none",
+    "_left_": {
+        "type": "string",
+        "value": "0"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 2,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_top_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "94%"
+    },
+    "autogrowmode": 1,
+    "canUpdateUI": true,
+    "centerx": {
+        "type": "string",
+        "value": "50%"
+    },
+    "containerweight": 100,
+    "counter": "00",
+    "disabledSkins": {
+        "rowFocusSkin": "s9390d2110f041d095cd62ef43994e85",
+        "rowSkin": "sbb55a438fb9414f9b564da51e56c576",
+        "sectionHeaderSkin": "scf74ef8d9ad409fb5c28675b918d32b"
+    },
+    "focusedindex": null,
+    "focuseditem": null,
+    "groupcells": false,
+    "hasSections": false,
+    "id": "segMessageList",
+    "info": null,
+    "ipad": {
+        "psp": {
+            "indicator": "rowselect"
+        }
+    },
+    "iphone": {
+        "psp": {
+            "indicator": "rowselect"
+        }
+    },
+    "iscustomlayout": false,
+    "isvisible": true,
+    "kuid": "f6afce9ba9f349d79091421112c89b6a",
+    "masterdata": {},
+    "name": "kony.ui.SegmentedUI2",
+    "needpageindicator": true,
+    "pageoffdotimage": "pageoffdot.png",
+    "pageondotimage": "pageondot.png",
+    "paginationconfig": {
+        "position": "bottom"
+    },
+    "parent": "flxMessagesList",
+    "pf": "frmOutboxMessage",
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "retainselection": false,
+    "rowTemplateId": "d1996101de484c37aa94ad2c9237eddd",
+    "rowcounter": 0,
+    "rowtemplate": "flxDraftMessage",
+    "screenlevelwidget": false,
+    "seccounter": 0,
+    "sectionHeaderTemplateId": null,
+    "selectedRows": null,
+    "selectedState": false,
+    "selectedindex": null,
+    "selectedindices": null,
+    "selecteditems": null,
+    "selectedsectionindex": 0,
+    "selectionbehavior": "default",
+    "separatorrequired": false,
+    "showscrollbars": false,
+    "viewtype": "tableview",
+    "vizProps": {},
+    "wType": "Segment",
+    "widgetalignment": 5,
+    "widgetdatamap": {
+        "btnTransfer": "btnTransfer",
+        "flxBottom": "flxBottom",
+        "flxCategory": "flxCategory",
+        "flxCustomerName": "flxCustomerName",
+        "flxDraftMessage": "flxDraftMessage",
+        "flxInboxMessage": "flxInboxMessage",
+        "flxLine": "flxLine",
+        "flxMain": "flxMain",
+        "flxMessage": "flxMessage",
+        "flxRequestId": "flxRequestId",
+        "flxStatus": "flxStatus",
+        "flxTime": "flxTime",
+        "flxTopContainer": "flxTopContainer",
+        "flxTransferDetails": "flxTransferDetails",
+        "flxTransferLeft": "flxTransferLeft",
+        "flxTransferMyDetails": "flxTransferMyDetails",
+        "flxUserID": "flxUserID",
+        "imgAttachementBg": "imgAttachementBg",
+        "imgLink": "imgLink",
+        "imgStatus": "imgStatus",
+        "lblCategory": "lblCategory",
+        "lblCustomerName": "lblCustomerName",
+        "lblDaye": "lblDaye",
+        "lblHyphen": "lblHyphen",
+        "lblNumber": "lblNumber",
+        "lblRequestID": "lblRequestID",
+        "lblStatus": "lblStatus",
+        "lblTime": "lblTime",
+        "lblTimeing": "lblTimeing",
+        "lblTransfer": "lblTransfer",
+        "lblTransferDetails": "lblTransferDetails",
+        "lblUserId": "lblUserId"
+    }
+}

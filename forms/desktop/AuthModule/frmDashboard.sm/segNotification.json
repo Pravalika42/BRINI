@@ -1,0 +1,215 @@
+{
+    "@class": "com.kony.gen.viz.model.container.KVizSegment2",
+    "DNDConfig": null,
+    "_data_": [
+        {
+            "imgProfile": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": "namefirstletter_j.png"
+            },
+            "lblApproveOrMessage": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "• Need Approval"
+            },
+            "lblDescriptionOrAmount": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "USD 1,500 "
+            },
+            "lblName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "John Doe"
+            },
+            "lblNotificationTime": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "1 minute ago"
+            }
+        },
+        {
+            "imgProfile": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": "namefirstletter_j.png"
+            },
+            "lblApproveOrMessage": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "• Need Approval"
+            },
+            "lblDescriptionOrAmount": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "USD 1,500 "
+            },
+            "lblName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "John Doe"
+            },
+            "lblNotificationTime": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "1 minute ago"
+            }
+        },
+        {
+            "imgProfile": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": "namefirstletter_j.png"
+            },
+            "lblApproveOrMessage": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "• Need Approval"
+            },
+            "lblDescriptionOrAmount": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "USD 1,500 "
+            },
+            "lblName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "John Doe"
+            },
+            "lblNotificationTime": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "1 minute ago"
+            }
+        },
+        {
+            "imgProfile": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": "namefirstletter_j.png"
+            },
+            "lblApproveOrMessage": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "• Need Approval"
+            },
+            "lblDescriptionOrAmount": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "USD 1,500 "
+            },
+            "lblName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "John Doe"
+            },
+            "lblNotificationTime": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "1 minute ago"
+            }
+        },
+        {
+            "imgProfile": {
+                "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                "src": "namefirstletter_j.png"
+            },
+            "lblApproveOrMessage": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "• Need Approval"
+            },
+            "lblDescriptionOrAmount": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "USD 1,500 "
+            },
+            "lblName": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "John Doe"
+            },
+            "lblNotificationTime": {
+                "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                "text": "1 minute ago"
+            }
+        }
+    ],
+    "_height_": {
+        "type": "string",
+        "value": "410dp"
+    },
+    "_indicator_": "none",
+    "_left_": {
+        "type": "string",
+        "value": "0"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 2,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_top_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "autogrowmode": 0,
+    "canUpdateUI": true,
+    "containerweight": 100,
+    "counter": "04",
+    "focusedindex": null,
+    "focuseditem": null,
+    "groupcells": false,
+    "hasSections": false,
+    "id": "segNotification",
+    "info": null,
+    "ipad": {
+        "psp": {
+            "indicator": "rowselect"
+        }
+    },
+    "iphone": {
+        "psp": {
+            "indicator": "rowselect"
+        }
+    },
+    "iscustomlayout": false,
+    "isvisible": true,
+    "kuid": "jc136bfdef824375b08042f71bcd14e0",
+    "masterdata": {},
+    "name": "kony.ui.SegmentedUI2",
+    "needpageindicator": true,
+    "pageoffdotimage": "pageoffdot.png",
+    "pageondotimage": "pageondot.png",
+    "paginationconfig": {
+        "position": "bottom"
+    },
+    "parent": "flxNotification",
+    "pf": "frmDashboard",
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "retainselection": false,
+    "rowTemplateId": "f35f248c803c4c21950736026fc5593c",
+    "rowcounter": 4,
+    "rowfocusskin": "sc54a47cfe69441d851cb40153a0fcce",
+    "rowskin": "s73ea7f28b0344eaa24d4d9a446a0faa",
+    "rowtemplate": "flxNotificaitionTemplate",
+    "screenlevelwidget": false,
+    "seccounter": 0,
+    "sectionheaderskin": "se2609e1913c4f979c6f509ca45b2502",
+    "selectedRows": null,
+    "selectedState": false,
+    "selectedindex": null,
+    "selectedindices": null,
+    "selecteditems": null,
+    "selectedsectionindex": 0,
+    "selectionbehavior": "default",
+    "separatorcolor": "aaaaaa00",
+    "separatorrequired": true,
+    "separatorthickness": 0,
+    "showscrollbars": false,
+    "viewtype": "tableview",
+    "vizProps": {},
+    "wType": "Segment",
+    "widgetalignment": 5,
+    "widgetdatamap": {
+        "flxNotificaitionTemplate": "flxNotificaitionTemplate",
+        "flxNotificationRowItems": "flxNotificationRowItems",
+        "flxSeparator": "flxSeparator",
+        "imgProfile": "imgProfile",
+        "lblApproveOrMessage": "lblApproveOrMessage",
+        "lblDescriptionOrAmount": "lblDescriptionOrAmount",
+        "lblName": "lblName",
+        "lblNotificationTime": "lblNotificationTime"
+    }
+}

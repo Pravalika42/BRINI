@@ -1,0 +1,91 @@
+{
+    "DNDConfig": null,
+    "_bottom_": {
+        "type": "number",
+        "value": ""
+    },
+    "_height_": {
+        "type": "ref",
+        "value": "preferred"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "20dp"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 6,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_percent_": true,
+    "_skin_": "s89853aafd734b5ebabd17a7d5b2844c",
+    "_top_": {
+        "type": "string",
+        "value": "0"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "97%"
+    },
+    "allboxes": [],
+    "autogrowmode": 1,
+    "canUpdateUI": true,
+    "centerx": {
+        "type": "number",
+        "value": ""
+    },
+    "children": [
+        "flxNameLabel",
+        "flxPhoneNumberLabel",
+        "flxEmailLabel",
+        "flxAddressLabel"
+    ],
+    "clipbounds": false,
+    "containerweight": 100,
+    "enablescrolling": true,
+    "id": "flxUsersLabels",
+    "info": null,
+    "iscustomlayout": false,
+    "isvisible": true,
+    "kuid": "e33dd73fac584959abb6c9ee2a602ec0",
+    "layouttype": 3,
+    "name": "kony.ui.FlexContainer",
+    "parent": "flxAdminUsersDetails",
+    "pf": "frmAdminUsersList",
+    "responsiveData": {
+        "b3": {
+            "bottom": {
+                "type": "string",
+                "value": "12dp"
+            },
+            "centerX": {
+                "type": "string",
+                "value": ""
+            },
+            "layoutType": 4,
+            "left": {
+                "type": "string",
+                "value": "16dp"
+            },
+            "width": {
+                "type": "string",
+                "value": "35%"
+            }
+        }
+    },
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "retainflowhorizontalalignment": false,
+    "snapgridsize": 10,
+    "snaptogrid": true,
+    "wType": "FlexContainer",
+    "widgetalignment": 1
+}

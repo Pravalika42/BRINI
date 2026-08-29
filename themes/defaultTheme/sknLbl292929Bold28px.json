@@ -1,0 +1,52 @@
+{
+    "android": {
+        "font_name": "default",
+        "font_size": 78,
+        "isForked": false
+    },
+    "androidwearos": {
+        "font_name": "default",
+        "font_size": 100,
+        "isForked": false
+    },
+    "background_color": "00000000",
+    "bg_type": "one",
+    "border_color": "424242ff",
+    "border_style": "plain",
+    "border_type": 0,
+    "border_width": 0,
+    "desktopweb": {
+        "font_name": "BRIDigitalText-SemiBold",
+        "font_size": 175,
+        "isForked": false
+    },
+    "fontSizeInPx": true,
+    "font_color": "292929ff",
+    "font_name": "iphoneSystem",
+    "font_size": 175,
+    "font_style": "normal",
+    "font_weight": "normal",
+    "ipad": {
+        "font_name": "System",
+        "font_size": 100,
+        "isForked": false
+    },
+    "iphone": {
+        "font_name": "System",
+        "font_size": 70,
+        "isForked": false
+    },
+    "isDefaultSkin": false,
+    "kuid": "sd956c334e904e76948ac61fdbe51f8d",
+    "tabrcandroid": {
+        "font_name": "default",
+        "font_size": 166,
+        "isForked": false
+    },
+    "wType": "Label",
+    "watchos": {
+        "font_name": "System",
+        "font_size": 100,
+        "isForked": false
+    }
+}

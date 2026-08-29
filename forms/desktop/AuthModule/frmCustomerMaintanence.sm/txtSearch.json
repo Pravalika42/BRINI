@@ -1,0 +1,82 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizTextBox2",
+    "DNDConfig": null,
+    "_height_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_padding_": [
+        44,
+        0,
+        0,
+        0
+    ],
+    "_placeholder_": "Search by CIF or Customer Name",
+    "_skin_": "sd3117e1b65e4931ba6f7cae247701a3",
+    "_text_": "",
+    "_top_": {
+        "type": "string",
+        "value": "0"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "activeStateSkin": "s5f137394a5c4680a9965a6ea1a1f473",
+    "activestateskin": "",
+    "autocapitalize": "none",
+    "autocomplete": false,
+    "autocorrect": false,
+    "autofilter": false,
+    "canUpdateUI": true,
+    "containerheight": "",
+    "containerheightmode": 1,
+    "containerweight": 100,
+    "contentalignment": 4,
+    "desktopweb": {
+        "placeholderSkin": "s6dba6e15a774751879ed90a03522a6a"
+    },
+    "disabledSkins": {},
+    "focusskin": "sca8a96337094e75b824cc0bc9e46d1c",
+    "id": "txtSearch",
+    "info": null,
+    "iscustomlayout": false,
+    "isvisible": true,
+    "keyboardstyle": "A",
+    "keyboardtype": "A",
+    "kuid": "d0b2b26100b944cbaa349766cfebee03",
+    "maxtextlength": 35,
+    "mode": "A",
+    "name": "kony.ui.TextBox2",
+    "paddinginpixel": true,
+    "parent": "flxSearchUsers",
+    "pf": "frmCustomerMaintanence",
+    "placeholderi18n": "i18n.BRI.SearchText",
+    "placeholderskin": "s6dba6e15a774751879ed90a03522a6a",
+    "responsiveData": {
+        "b1": {},
+        "b3": {
+            "activeStateSkin": "s5f137394a5c4680a9965a6ea1a1f473",
+            "desktopweb": {},
+            "disabledSkins": {},
+            "text": ""
+        }
+    },
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "securetextentry": false,
+    "textinputmode": "A",
+    "tooltip": "",
+    "viewtype": "default",
+    "wType": "TextField"
+}

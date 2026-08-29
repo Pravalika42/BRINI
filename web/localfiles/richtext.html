@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Rich Text Editor</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+    }
+
+    #editor {
+        min-height: 250px;
+        padding: 10px;
+        outline: none;
+        border: 1px solid #ccc;
+        font-size: 14px;
+    }
+</style>
+</head>
+
+<body>
+
+<div id="editor" contenteditable="true"></div>
+
+<script>
+
+    var editor = document.getElementById("editor");
+
+    // 🔹 Send content automatically when user types
+    editor.addEventListener("input", function () {
+        sendContentToParent();
+    });
+    editor.addEventListener("keyup", function () {
+    sendContentToParent();
+});
+
+    // 🔹 Function called from Kony controller (Save button)
+    function sendContentToParent() {
+        var content = editor.innerHTML;
+        window.parent.postMessage(content, "*");
+    }
+
+    // 🔹 Function to set content from Kony (Edit flow)
+    function setEditorContent(content) {
+        editor.innerHTML = content || "";
+    }
+
+    // 🔹 Optional: Clean empty content on blur
+    editor.addEventListener("blur", function () {
+        if (editor.innerHTML === "<br>" || 
+            editor.innerHTML === "<p><br></p>" || 
+            editor.innerHTML.trim() === "") {
+            editor.innerHTML = "";
+        }
+    });
+
+</script>
+
+</body>
+</html>

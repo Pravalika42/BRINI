@@ -1,0 +1,203 @@
+{
+    "@class": "com.kony.gen.viz.model.container.KVizSegment2",
+    "DNDConfig": null,
+    "_data_": [
+        [
+            {
+                "lblAction": {
+                    "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                    "i18nkey": "i18n.BRI.action",
+                    "text": "Action"
+                },
+                "lblDefault": {
+                    "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                    "text": "Default"
+                },
+                "lblTemplateName": {
+                    "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                    "text": "Template Name"
+                },
+                "lblcreated": {
+                    "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                    "text": "Last Edited"
+                }
+            },
+            [
+                {
+                    "imgAction": {
+                        "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                        "src": ""
+                    },
+                    "lblDefaultvalue": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblTemplatevalue": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblcreatedvalue": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    }
+                }
+            ]
+        ],
+        [
+            {
+                "lblAction": {
+                    "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                    "i18nkey": "i18n.BRI.action",
+                    "text": "Action"
+                },
+                "lblDefault": {
+                    "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                    "text": "Default"
+                },
+                "lblTemplateName": {
+                    "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                    "text": "Template Name"
+                },
+                "lblcreated": {
+                    "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                    "text": "Last Edited"
+                }
+            },
+            [
+                {
+                    "imgAction": {
+                        "@class": "com.viz.ide.model.segment.ImageSegmentData",
+                        "src": ""
+                    },
+                    "lblDefaultvalue": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblTemplatevalue": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    },
+                    "lblcreatedvalue": {
+                        "@class": "com.viz.ide.model.segment.SimpleTextSegmentData",
+                        "text": ""
+                    }
+                }
+            ]
+        ]
+    ],
+    "_height_": {
+        "type": "ref",
+        "value": "preferred"
+    },
+    "_indicator_": "none",
+    "_left_": {
+        "type": "string",
+        "value": "0"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 2,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_top_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "autogrowmode": 1,
+    "canUpdateUI": true,
+    "containerweight": 100,
+    "counter": "10",
+    "disabledSkins": {
+        "rowFocusSkin": "se43983a5ff7429ca8f9154c0f42cbdd",
+        "sectionHeaderSkin": "sabbec536c2c49b0909e98ededf9770a"
+    },
+    "focusedindex": null,
+    "focuseditem": null,
+    "groupcells": false,
+    "hasSections": true,
+    "id": "segTemplate",
+    "info": null,
+    "ipad": {
+        "psp": {
+            "indicator": "rowselect"
+        }
+    },
+    "iphone": {
+        "psp": {
+            "indicator": "rowselect"
+        }
+    },
+    "iscustomlayout": false,
+    "isvisible": true,
+    "kuid": "e75b43600383443282d5b4bf0280d3e7",
+    "masterdata": {},
+    "name": "kony.ui.SegmentedUI2",
+    "needpageindicator": true,
+    "pageoffdotimage": "pageoffdot.png",
+    "pageondotimage": "pageondot.png",
+    "paginationconfig": {
+        "position": "bottom"
+    },
+    "parent": "flxAddContainer",
+    "pf": "frmEmailTemplate",
+    "responsiveData": {
+        "b2": {},
+        "b3": {}
+    },
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "retainselection": false,
+    "rowTemplateId": "ccb7d4ac82a6465282cef16658b28730",
+    "rowcounter": 0,
+    "rowskin": "s8b2f9432c764a5aa9ce0d1dda4e8604",
+    "rowtemplate": "flxEmailRowTemplate",
+    "screenlevelwidget": false,
+    "seccounter": 1,
+    "sectionHeaderTemplateId": "f5745745615c4d06b45601f4c213045c",
+    "sectionheadertemplate": "flxEmailHeader",
+    "selectedRows": null,
+    "selectedState": false,
+    "selectedindex": null,
+    "selectedindices": null,
+    "selecteditems": null,
+    "selectedsectionindex": 0,
+    "selectionbehavior": "default",
+    "separatorrequired": false,
+    "showscrollbars": false,
+    "viewtype": "tableview",
+    "vizProps": {},
+    "wType": "Segment",
+    "widgetalignment": 5,
+    "widgetdatamap": {
+        "flxAction": "flxAction",
+        "flxContainer": "flxContainer",
+        "flxDefault": "flxDefault",
+        "flxEmailHeader": "flxEmailHeader",
+        "flxEmailRowTemplate": "flxEmailRowTemplate",
+        "flxSeparator": "flxSeparator",
+        "flxTemplate": "flxTemplate",
+        "flxTemplateName": "flxTemplateName",
+        "flxcreatedby": "flxcreatedby",
+        "flxgroup": "flxgroup",
+        "imgAction": "imgAction",
+        "lblAction": "lblAction",
+        "lblDefault": "lblDefault",
+        "lblDefaultvalue": "lblDefaultvalue",
+        "lblTemplateName": "lblTemplateName",
+        "lblTemplatevalue": "lblTemplatevalue",
+        "lblcreated": "lblcreated",
+        "lblcreatedvalue": "lblcreatedvalue"
+    }
+}
